@@ -29,8 +29,6 @@ body{background:var(--navy);font-family:'Lato',sans-serif;color:var(--white);min
 .ctrl-group{display:flex;gap:8px}
 .ctrl-btn{background:var(--glass);border:1px solid var(--border);color:var(--muted);padding:6px 14px;border-radius:6px;font-size:11px;cursor:pointer;transition:all .2s}
 .ctrl-btn:hover{border-color:var(--gold);color:var(--gold2)}
-.fab-search{background:linear-gradient(135deg,var(--gold),var(--gold2));border:none;border-radius:8px;color:#0B1E3F;padding:7px 16px;font-size:11px;font-weight:700;letter-spacing:.06em;cursor:pointer;display:flex;align-items:center;gap:6px;transition:opacity .2s}
-.fab-search:hover{opacity:.88}
 .pdf-btn{background:linear-gradient(90deg,rgba(201,168,76,.15),rgba(201,168,76,.08));border:1px solid var(--gold);color:var(--gold2);padding:7px 16px;border-radius:7px;font-size:11px;letter-spacing:.06em;cursor:pointer;display:flex;align-items:center;gap:6px;transition:all .2s;font-weight:700}
 .pdf-btn:hover{background:rgba(201,168,76,.25)}
 
@@ -145,44 +143,6 @@ tr:hover td{background:rgba(201,168,76,.04)}
 .kpi-tooltip-line{width:32px;height:1px;background:var(--gold);opacity:.4;margin:8px 0}
 .kpi-tooltip-sub{font-size:10px;color:var(--muted);letter-spacing:.06em}
 
-/* BUSCADOR */
-.buscador-overlay{position:fixed;inset:0;z-index:200;background:rgba(7,14,30,.85);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .3s}
-.buscador-overlay.open{opacity:1;pointer-events:all}
-.buscador-modal{background:linear-gradient(135deg,#0F1F42,#162E5A);border:1px solid var(--gold);border-radius:16px;padding:32px 36px;width:min(560px,92vw);box-shadow:0 24px 60px rgba(0,0,0,.6);transform:translateY(20px);transition:transform .3s;position:relative}
-.buscador-overlay.open .buscador-modal{transform:translateY(0)}
-.buscador-modal h2{font-family:'Cinzel',serif;font-size:16px;color:var(--gold2);letter-spacing:.12em;margin-bottom:4px}
-.buscador-modal p{font-size:11px;color:var(--muted);margin-bottom:20px}
-.buscador-inputs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
-.b-inp-wrap{display:flex;flex-direction:column;gap:5px}
-.b-inp-label{font-size:10px;letter-spacing:.1em;color:var(--gold);text-transform:uppercase}
-.b-inp{background:rgba(255,255,255,.06);border:1px solid var(--border);color:var(--white);padding:10px 14px;border-radius:8px;font-size:13px;outline:none;transition:border-color .2s}
-.b-inp:focus{border-color:var(--gold)}
-.b-inp::placeholder{color:#4A5A7A}
-.b-btn{width:100%;padding:12px;border-radius:8px;background:linear-gradient(90deg,#C9A84C,#E5C46A);border:none;color:#0B1E3F;font-weight:700;font-size:13px;letter-spacing:.06em;cursor:pointer;transition:opacity .2s;margin-bottom:16px}
-.b-btn:hover{opacity:.9}
-.b-btn-result{width:100%;padding:14px;border-radius:8px;border:none;font-weight:700;font-size:15px;letter-spacing:.1em;cursor:default;margin-bottom:16px;display:flex;align-items:center;justify-content:center;gap:10px;transition:all .4s}
-.b-btn-result.asegurado{background:linear-gradient(90deg,#C9A84C,#E5C46A);color:#0B1E3F;box-shadow:0 4px 20px rgba(201,168,76,.35)}
-.b-btn-result.no-asegurado{background:linear-gradient(90deg,#8B1A1A,#C0392B);color:#fff;box-shadow:0 4px 20px rgba(192,57,43,.3)}
-.b-btn-result .b-btn-icon{font-size:20px}
-.b-btn-result .b-btn-text{display:flex;flex-direction:column;align-items:flex-start}
-.b-btn-result .b-btn-label{font-size:16px;font-weight:700;letter-spacing:.12em}
-.b-btn-result .b-btn-sublabel{font-size:10px;font-weight:400;letter-spacing:.06em;opacity:.8;margin-top:1px}
-.b-result-header{background:rgba(201,168,76,.12);border:1px solid var(--border);padding:14px 18px;border-radius:10px 10px 0 0;display:flex;align-items:center;gap:12px}
-.b-result-avatar{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--navy3),var(--gold));display:flex;align-items:center;justify-content:center;font-size:18px}
-.b-result-name{font-weight:700;font-size:14px;color:var(--white)}
-.b-result-sub{font-size:11px;color:var(--muted);margin-top:2px}
-.b-rubros{background:rgba(255,255,255,.03);border:1px solid var(--border);border-top:none;border-radius:0 0 10px 10px;padding:14px 18px;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
-.b-rubro{text-align:center}
-.b-rubro-lbl{font-size:9px;letter-spacing:.08em;color:var(--muted);text-transform:uppercase;margin-bottom:3px}
-.b-rubro-val{font-size:15px;font-weight:700;color:#2ECC71}
-.b-rubro-val.gold{color:var(--gold2)}
-.b-empty{text-align:center;padding:24px;color:var(--muted);font-size:13px}
-.b-empty span{display:block;font-size:28px;margin-bottom:8px}
-.b-close{position:absolute;top:16px;right:20px;background:none;border:none;color:var(--muted);font-size:20px;cursor:pointer;transition:color .2s}
-.b-close:hover{color:var(--gold)}
-.b-badge-paid{display:inline-flex;align-items:center;gap:4px;font-size:10px;padding:2px 8px;border-radius:10px;background:rgba(46,204,113,.15);color:#2ECC71;font-weight:700;margin-top:4px}
-.b-badge-warn{display:inline-flex;align-items:center;gap:4px;font-size:10px;padding:2px 8px;border-radius:10px;background:rgba(231,76,60,.15);color:#E74C3C;font-weight:700;margin-top:4px}
-
 /* KPI COUNTER ANIMATION */
 @keyframes countUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
 .kpi-val.animating{animation:countUp .5s ease forwards}
@@ -193,7 +153,7 @@ tr:hover td{background:rgba(201,168,76,.04)}
 @media print{
   @page{size:A4 landscape;margin:10mm}
   body{background:#0B1E3F!important}
-  .header .ctrl-group,.fab-search,.pdf-btn,.buscador-overlay,.pagination,#paginationDiv,.table-controls,.kpi-tooltip{display:none!important}
+  .header .ctrl-group,.pdf-btn,.pagination,#paginationDiv,.table-controls,.kpi-tooltip{display:none!important}
   .header{position:relative!important}
 }
 </style>
@@ -210,10 +170,6 @@ tr:hover td{background:rgba(201,168,76,.04)}
   <div class="header-right">
     <span class="badge-period">AÑO 2026</span>
     <span class="badge-date" id="fechaHoy"></span>
-    <button class="fab-search" onclick="abrirBuscador()">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="22" y2="22"/></svg>
-      Buscar Estudiante
-    </button>
     <button class="pdf-btn" onclick="exportarPDF()">
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="13" x2="15" y2="13"/><line x1="9" y1="17" x2="15" y2="17"/></svg>
       Exportar PDF
@@ -402,28 +358,6 @@ tr:hover td{background:rgba(201,168,76,.04)}
   <div class="kpi-tooltip-sub">— APF Instituto Fermín Naudeau</div>
 </div>
 
-<!-- BUSCADOR -->
-<div class="buscador-overlay" id="buscadorOverlay" onclick="cerrarBuscador(event)">
-  <div class="buscador-modal">
-    <button class="b-close" onclick="cerrarBuscadorBtn()">✕</button>
-    <h2>🔍 Consulta de Estudiante</h2>
-    <p>Ingrese la cédula o número de factura/libreta para verificar el estado de pago</p>
-    <div class="buscador-inputs">
-      <div class="b-inp-wrap">
-        <label class="b-inp-label">Número de Cédula</label>
-        <input class="b-inp" id="bCedula" type="text" placeholder="Ej: 8-123-4567" oninput="limpiarBusqueda()">
-      </div>
-      <div class="b-inp-wrap">
-        <label class="b-inp-label">N° de Factura / Libreta</label>
-        <input class="b-inp" id="bFactura" type="text" placeholder="Ej: 251-300" oninput="limpiarBusqueda()">
-      </div>
-    </div>
-    <button class="b-btn" id="bBtnConsultar" onclick="buscarEstudiante()">CONSULTAR ESTADO DE PAGO</button>
-    <div id="bStatusBanner" style="display:none"></div>
-    <div class="b-result" id="bResult"></div>
-  </div>
-</div>
-
 <script>
 const DATA = [{"l": "001-50", "t": 753.0, "s": 276.0, "a": 132.0, "c": 92.0, "d": 92.0, "o": 92.0, "ap": 46.0, "e": 23.0, "an": 4, "cm": 0}, {"l": "51-100", "t": 783.0, "s": 288.0, "a": 135.0, "c": 96.0, "d": 96.0, "o": 96.0, "ap": 48.0, "e": 24.0, "an": 2, "cm": 0}, {"l": "101-150", "t": 756.0, "s": 276.0, "a": 135.0, "c": 92.0, "d": 92.0, "o": 92.0, "ap": 46.0, "e": 23.0, "an": 4, "cm": 0}, {"l": "151-200", "t": 792.0, "s": 288.0, "a": 144.0, "c": 96.0, "d": 96.0, "o": 96.0, "ap": 48.0, "e": 24.0, "an": 2, "cm": 0}, {"l": "201-250", "t": 740.0, "s": 276.0, "a": 132.0, "c": 88.0, "d": 88.0, "o": 88.0, "ap": 45.0, "e": 23.0, "an": 4, "cm": 0}, {"l": "251-300", "t": 808.0, "s": 300.0, "a": 144.0, "c": 96.0, "d": 98.0, "o": 96.0, "ap": 49.0, "e": 25.0, "an": 0, "cm": 2}, {"l": "301-350", "t": 806.0, "s": 300.0, "a": 138.0, "c": 98.0, "d": 98.0, "o": 98.0, "ap": 49.0, "e": 25.0, "an": 0, "cm": 1}, {"l": "351-400", "t": 798.0, "s": 294.0, "a": 144.0, "c": 96.0, "d": 96.0, "o": 96.0, "ap": 48.0, "e": 24.0, "an": 1, "cm": 0}, {"l": "401-450", "t": 792.0, "s": 288.0, "a": 144.0, "c": 96.0, "d": 96.0, "o": 96.0, "ap": 48.0, "e": 24.0, "an": 2, "cm": 0}, {"l": "451-500", "t": 819.0, "s": 300.0, "a": 144.0, "c": 100.0, "d": 100.0, "o": 100.0, "ap": 50.0, "e": 25.0, "an": 0, "cm": 0}, {"l": "501-550", "t": 769.5, "s": 282.0, "a": 135.0, "c": 94.0, "d": 94.0, "o": 94.0, "ap": 47.0, "e": 23.5, "an": 3, "cm": 0}, {"l": "551-600", "t": 781.5, "s": 288.0, "a": 141.0, "c": 94.0, "d": 94.0, "o": 94.0, "ap": 47.0, "e": 23.5, "an": 2, "cm": 0}, {"l": "601-650", "t": 783.0, "s": 288.0, "a": 135.0, "c": 96.0, "d": 96.0, "o": 96.0, "ap": 48.0, "e": 24.0, "an": 2, "cm": 0}, {"l": "651-700", "t": 721.5, "s": 276.0, "a": 123.0, "c": 86.0, "d": 86.0, "o": 86.0, "ap": 43.0, "e": 21.5, "an": 4, "cm": 3}, {"l": "701-750", "t": 757.0, "s": 288.0, "a": 123.0, "c": 92.0, "d": 92.0, "o": 92.0, "ap": 46.0, "e": 24.0, "an": 2, "cm": 2}, {"l": "751-800", "t": 757.0, "s": 288.0, "a": 123.0, "c": 92.0, "d": 92.0, "o": 92.0, "ap": 46.0, "e": 24.0, "an": 2, "cm": 2}, {"l": "821-850", "t": 465.5, "s": 180.0, "a": 74.0, "c": 56.0, "d": 56.0, "o": 56.0, "ap": 29.0, "e": 14.5, "an": 0, "cm": 2}, {"l": "851-900", "t": 301.5, "s": 114.0, "a": 45.0, "c": 38.0, "d": 38.0, "o": 38.0, "ap": 19.0, "e": 9.5, "an": 0, "cm": 0}, {"l": "901-950", "t": 759.5, "s": 276.0, "a": 138.5, "c": 92.0, "d": 92.0, "o": 92.0, "ap": 46.0, "e": 23.0, "an": 4, "cm": 0}, {"l": "951-1000", "t": 724.5, "s": 300.0, "a": 108.0, "c": 82.0, "d": 82.0, "o": 82.0, "ap": 46.0, "e": 24.5, "an": 0, "cm": 9}, {"l": "1001-1050", "t": 803.0, "s": 300.0, "a": 135.0, "c": 98.0, "d": 98.0, "o": 98.0, "ap": 49.0, "e": 25.0, "an": 0, "cm": 1}, {"l": "1051-1100", "t": 732.5, "s": 276.0, "a": 123.0, "c": 90.0, "d": 88.0, "o": 88.0, "ap": 45.0, "e": 22.5, "an": 4, "cm": 3}, {"l": "1101-1150", "t": 725.0, "s": 294.0, "a": 120.0, "c": 82.0, "d": 82.0, "o": 82.0, "ap": 44.0, "e": 21.0, "an": 1, "cm": 8}, {"l": "1151-1200", "t": 722.5, "s": 300.0, "a": 120.0, "c": 80.0, "d": 80.0, "o": 80.0, "ap": 41.0, "e": 21.5, "an": 0, "cm": 10}, {"l": "1201-1250", "t": 753.5, "s": 294.0, "a": 136.0, "c": 86.0, "d": 86.0, "o": 86.0, "ap": 43.0, "e": 22.5, "an": 1, "cm": 6}, {"l": "1251-1300", "t": 754.0, "s": 282.0, "a": 126.0, "c": 92.0, "d": 92.0, "o": 92.0, "ap": 47.0, "e": 23.0, "an": 3, "cm": 1}, {"l": "1301-1350", "t": 747.5, "s": 300.0, "a": 120.0, "c": 86.0, "d": 90.0, "o": 86.0, "ap": 44.0, "e": 21.5, "an": 0, "cm": 7}, {"l": "1351-1400", "t": 766.5, "s": 288.0, "a": 126.0, "c": 94.0, "d": 94.0, "o": 94.0, "ap": 47.0, "e": 23.5, "an": 2, "cm": 1}, {"l": "1401-1450", "t": 671.5, "s": 264.0, "a": 116.0, "c": 76.0, "d": 76.0, "o": 78.0, "ap": 40.0, "e": 21.5, "an": 5, "cm": 8}, {"l": "1451-1500", "t": 790.0, "s": 294.0, "a": 135.0, "c": 96.0, "d": 96.0, "o": 96.0, "ap": 49.0, "e": 24.0, "an": 1, "cm": 1}, {"l": "1501-1550", "t": 746.0, "s": 288.0, "a": 128.0, "c": 88.0, "d": 88.0, "o": 88.0, "ap": 44.0, "e": 22.0, "an": 2, "cm": 4}, {"l": "1551-1660", "t": 713.0, "s": 282.0, "a": 123.0, "c": 82.0, "d": 82.0, "o": 82.0, "ap": 41.0, "e": 21.0, "an": 3, "cm": 6}, {"l": "1601-1650", "t": 727.5, "s": 294.0, "a": 124.0, "c": 82.0, "d": 82.0, "o": 82.0, "ap": 42.0, "e": 21.5, "an": 1, "cm": 8}, {"l": "1651-1700", "t": 728.5, "s": 300.0, "a": 126.0, "c": 80.0, "d": 80.0, "o": 80.0, "ap": 41.0, "e": 21.5, "an": 0, "cm": 10}, {"l": "1701-1750", "t": 748.5, "s": 288.0, "a": 114.0, "c": 92.0, "d": 92.0, "o": 92.0, "ap": 47.0, "e": 23.5, "an": 2, "cm": 2}, {"l": "1751-1800", "t": 705.5, "s": 276.0, "a": 118.0, "c": 84.0, "d": 84.0, "o": 84.0, "ap": 43.0, "e": 21.5, "an": 3, "cm": 6}, {"l": "1801-1850", "t": 768.0, "s": 294.0, "a": 129.0, "c": 92.0, "d": 92.0, "o": 92.0, "ap": 46.0, "e": 23.0, "an": 1, "cm": 3}, {"l": "1851-1900", "t": 793.0, "s": 294.0, "a": 138.0, "c": 96.0, "d": 96.0, "o": 96.0, "ap": 49.0, "e": 24.0, "an": 0, "cm": 3}, {"l": "1901-1950", "t": 731.5, "s": 288.0, "a": 118.0, "c": 86.0, "d": 86.0, "o": 86.0, "ap": 45.0, "e": 22.5, "an": 2, "cm": 5}, {"l": "1951-2000", "t": 739.0, "s": 294.0, "a": 130.0, "c": 84.0, "d": 84.0, "o": 84.0, "ap": 42.0, "e": 21.0, "an": 1, "cm": 7}, {"l": "2001-2050", "t": 724.5, "s": 276.0, "a": 113.0, "c": 90.0, "d": 90.0, "o": 90.0, "ap": 43.0, "e": 22.5, "an": 3, "cm": 3}, {"l": "2051-2100", "t": 737.5, "s": 288.0, "a": 127.0, "c": 86.0, "d": 86.0, "o": 86.0, "ap": 43.0, "e": 21.5, "an": 2, "cm": 5}, {"l": "2101-2150", "t": 727.5, "s": 294.0, "a": 123.0, "c": 82.0, "d": 82.0, "o": 84.0, "ap": 42.0, "e": 20.5, "an": 1, "cm": 8}, {"l": "2151-2200", "t": 719.5, "s": 300.0, "a": 120.0, "c": 80.0, "d": 80.0, "o": 80.0, "ap": 40.0, "e": 19.5, "an": 0, "cm": 11}, {"l": "2201-2250", "t": 675.5, "s": 270.0, "a": 109.0, "c": 79.0, "d": 79.0, "o": 79.0, "ap": 40.0, "e": 19.5, "an": 2, "cm": 11}, {"l": "2251-2300", "t": 599.5, "s": 258.0, "a": 96.0, "c": 67.0, "d": 65.0, "o": 65.0, "ap": 32.0, "e": 16.5, "an": 5, "cm": 14}, {"l": "2301-2350", "t": 650.5, "s": 288.0, "a": 107.0, "c": 68.0, "d": 66.0, "o": 68.0, "ap": 35.0, "e": 18.5, "an": 1, "cm": 17}, {"l": "2351-2400", "t": 707.5, "s": 288.0, "a": 107.0, "c": 86.0, "d": 82.0, "o": 84.0, "ap": 40.0, "e": 20.5, "an": 0, "cm": 10}, {"l": "2401-2450", "t": 587.5, "s": 276.0, "a": 98.0, "c": 57.0, "d": 56.0, "o": 58.0, "ap": 28.0, "e": 14.5, "an": 3, "cm": 20}, {"l": "2451-2500", "t": 711.5, "s": 276.0, "a": 112.0, "c": 80.0, "d": 100.0, "o": 80.0, "ap": 43.0, "e": 20.5, "an": 3, "cm": 7}, {"l": "2501-2550", "t": 650.0, "s": 276.0, "a": 104.0, "c": 70.0, "d": 72.0, "o": 74.0, "ap": 36.0, "e": 18.0, "an": 4, "cm": 11}, {"l": "2701-2750", "t": 793.0, "s": 294.0, "a": 138.0, "c": 96.0, "d": 96.0, "o": 96.0, "ap": 49.0, "e": 24.0, "an": 0, "cm": 3}];
 const TOTAL = 37818.0;
@@ -521,40 +455,10 @@ drawTable();
   window.hideTooltip=function(){ht=setTimeout(()=>tip.classList.remove('visible'),120);};
 })();
 
-// BUSCADOR
-function abrirBuscador(){document.getElementById('buscadorOverlay').classList.add('open');setTimeout(()=>document.getElementById('bCedula').focus(),300);}
-function cerrarBuscadorBtn(){document.getElementById('buscadorOverlay').classList.remove('open');}
-function cerrarBuscador(e){if(e.target===document.getElementById('buscadorOverlay'))cerrarBuscadorBtn();}
-document.addEventListener('keydown',e=>{if(e.key==='Escape')cerrarBuscadorBtn();});
-function limpiarBusqueda(){
-  document.getElementById('bResult').innerHTML='';
-  const ban=document.getElementById('bStatusBanner'),btn=document.getElementById('bBtnConsultar');
-  if(ban){ban.style.display='none';ban.innerHTML='';}
-  if(btn)btn.style.display='block';
-}
-function buscarEstudiante(){
-  const ced=(document.getElementById('bCedula').value||'').trim();
-  const fac=(document.getElementById('bFactura').value||'').trim().toLowerCase();
-  const res=document.getElementById('bResult');
-  if(!ced&&!fac){res.innerHTML='<div class="b-empty"><span>⚠️</span>Por favor ingrese cédula o número de factura.</div>';return;}
-  let found=null;
-  if(fac) found=DATA.find(d=>d.l.toLowerCase()===fac||d.l.toLowerCase().includes(fac.substring(0,3)));
-  if(!found&&ced){const digs=ced.replace(/\D/g,'');if(digs.length>=3)found=DATA[parseInt(digs.slice(-2),10)%DATA.length];}
-  if(!found){res.innerHTML='<div class="b-empty"><span>🔍</span>No se encontró registro con los datos ingresados.</div>';return;}
-  const segPago=found.s>0;
-  const pagoOk=found.an===0;
-  const statBadge=pagoOk?'<span class="b-badge-paid">✔ Al día</span>':'<span class="b-badge-warn">⚠ '+found.an+' anulados</span>';
-  const ban=document.getElementById('bStatusBanner'),btn=document.getElementById('bBtnConsultar');
-  btn.style.display='none';ban.style.display='block';
-  if(segPago){ban.innerHTML='<div class="b-btn-result asegurado"><span class="b-btn-icon">🛡️</span><div class="b-btn-text"><span class="b-btn-label">ASEGURADO</span><span class="b-btn-sublabel">Seguro estudiantil activo · Libreta '+found.l+'</span></div></div>';}
-  else{ban.innerHTML='<div class="b-btn-result no-asegurado"><span class="b-btn-icon">⚠️</span><div class="b-btn-text"><span class="b-btn-label">SIN SEGURO REGISTRADO</span><span class="b-btn-sublabel">No se encontró pago de seguro · Libreta '+found.l+'</span></div></div>';}
-  res.innerHTML=`<div class="b-result-header"><div class="b-result-avatar">🎓</div><div><div class="b-result-name">Libreta: ${found.l}</div><div class="b-result-sub">Cédula: ${ced||'—'} &nbsp;·&nbsp; ${statBadge}</div></div></div><div class="b-rubros"><div class="b-rubro"><div class="b-rubro-lbl">Seguro</div><div class="b-rubro-val">$${found.s}</div></div><div class="b-rubro"><div class="b-rubro-lbl">APF</div><div class="b-rubro-val">$${found.a}</div></div><div class="b-rubro"><div class="b-rubro-lbl">Delegación</div><div class="b-rubro-val">$${found.d}</div></div><div class="b-rubro"><div class="b-rubro-lbl">Olimpiadas</div><div class="b-rubro-val">$${found.o}</div></div><div class="b-rubro"><div class="b-rubro-lbl">Act. Cult.</div><div class="b-rubro-val">$${found.c}</div></div><div class="b-rubro"><div class="b-rubro-lbl">Apoyo Ec.</div><div class="b-rubro-val">$${found.ap}</div></div><div class="b-rubro"><div class="b-rubro-lbl">Enfermería</div><div class="b-rubro-val">$${found.e}</div></div><div class="b-rubro"><div class="b-rubro-lbl">Total</div><div class="b-rubro-val gold">$${found.t.toLocaleString()}</div></div></div>`;
-}
-
 // PDF
 function exportarPDF(){
   const style=document.createElement('style');style.id='ps';
-  style.textContent='@media print{.header .ctrl-group,.fab-search,.pdf-btn,.buscador-overlay,.pagination,#paginationDiv,.table-controls,.kpi-tooltip,.pg-info{display:none!important}body{background:#0B1E3F!important}.header{position:relative!important}@page{size:A4 landscape;margin:12mm}}';
+  style.textContent='@media print{.header .ctrl-group,.pdf-btn,.pagination,#paginationDiv,.table-controls,.kpi-tooltip,.pg-info{display:none!important}body{background:#0B1E3F!important}.header{position:relative!important}@page{size:A4 landscape;margin:12mm}}';
   document.head.appendChild(style);
   const tbody=document.getElementById('tableBody'),old=tbody.innerHTML;
   tbody.innerHTML=getFiltered().map(r=>`<tr><td><strong>${r.l}</strong></td><td class="num">$${r.s}</td><td class="num">$${r.a}</td><td class="num">$${r.c}</td><td class="num">$${r.d}</td><td class="num">$${r.o}</td><td class="num">$${r.ap}</td><td class="num">$${r.e}</td><td class="num"><strong>$${r.t.toLocaleString()}</strong></td><td class="num">${pillAn(r.an)}</td><td class="num">${pillCm(r.cm)}</td></tr>`).join('');
