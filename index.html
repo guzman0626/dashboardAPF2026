@@ -79,7 +79,7 @@ body{background:var(--navy);font-family:'Lato',sans-serif;color:var(--white);min
 .ampm-sub{font-size:10px;color:var(--muted);margin-top:2px}
 
 .est-tag{font-family:Lato,sans-serif;font-size:9px;letter-spacing:.08em;color:var(--navy);background:var(--gold2);padding:2px 7px;border-radius:4px;margin-left:6px;vertical-align:middle}
-.est-note{font-size:11px;color:var(--muted);margin:-8px 0 12px}
+.est-note{font-size:11px;color:var(--muted);margin:-8px 0 12px;line-height:1.5}
 
 /* SEMAFORO */
 .semaforo{display:flex;gap:18px;justify-content:center;margin:10px 0}
@@ -106,7 +106,7 @@ body{background:var(--navy);font-family:'Lato',sans-serif;color:var(--white);min
 
 .trend-note{font-size:11px;color:var(--muted);margin-top:12px;line-height:1.5}
 .trend-note strong{color:var(--white)}
-.trend-dot{display:inline-block;width:8px;height:8px;border-radius:2px;background:#E57368;margin-right:6px}
+.trend-dot{display:inline-block;width:8px;height:8px;border-radius:2px;background:rgba(143,180,227,.55);margin-right:6px}
 
 /* RANKING */
 .rank-row{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--border);font-size:11px}
@@ -232,50 +232,50 @@ tr:hover td{background:rgba(201,168,76,.04)}
   <div class="kpi-card accent">
     <div class="kpi-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg></div>
     <div class="kpi-label">Total General Recaudado</div>
-    <div class="kpi-val gold" id="kv0">$37,818.00</div>
-    <div class="kpi-sub">52 libretas consolidadas</div>
+    <div class="kpi-val gold" id="kv0">$38,742.00</div>
+    <div class="kpi-sub" id="ks0">52 libretas consolidadas</div>
   </div>
   <div class="kpi-card">
     <div class="kpi-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M12 9v6M9 12h6"/></svg></div>
     <div class="kpi-label">Total Seguros Estudiantiles</div>
-    <div class="kpi-val" id="kv1">$14,640.00</div>
-    <div class="kpi-sub">38.7% del total recaudado</div>
+    <div class="kpi-val" id="kv1">$15,030.00</div>
+    <div class="kpi-sub" id="ks1">38.7% del total recaudado</div>
   </div>
   <div class="kpi-card">
     <div class="kpi-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 10h16M12 3l8 5H4z"/><path d="M6 10v8M10 10v8M14 10v8M18 10v8"/></svg></div>
     <div class="kpi-label">Total APF</div>
-    <div class="kpi-val" id="kv2">$6,396.50</div>
-    <div class="kpi-sub">16.9% del total recaudado</div>
+    <div class="kpi-val" id="kv2">$6,547.50</div>
+    <div class="kpi-sub" id="ks2">16.9% del total recaudado</div>
   </div>
   <div class="kpi-card">
     <div class="kpi-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></div>
     <div class="kpi-label">Alumnos Turno AM</div>
-    <div class="kpi-val" id="kv3">1,496</div>
-    <div class="kpi-sub">58.3% de los alumnos</div>
+    <div class="kpi-val" id="kv3">1,440</div>
+    <div class="kpi-sub" id="ks3">58.3% de los alumnos</div>
   </div>
   <div class="kpi-card">
     <div class="kpi-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></div>
     <div class="kpi-label">Alumnos Turno PM</div>
     <div class="kpi-val" id="kv4">1,071</div>
-    <div class="kpi-sub">41.7% de los alumnos</div>
+    <div class="kpi-sub" id="ks4">41.7% de los alumnos</div>
   </div>
   <div class="kpi-card">
     <div class="kpi-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/></svg></div>
     <div class="kpi-label">Contribuciones Menores</div>
-    <div class="kpi-val" id="kv5">241</div>
-    <div class="kpi-sub">Casos registrados en el período</div>
+    <div class="kpi-val" id="kv5">259</div>
+    <div class="kpi-sub" id="ks5">Casos registrados en el período</div>
   </div>
   <div class="kpi-card">
     <div class="kpi-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/></svg></div>
     <div class="kpi-label">Solo Seguro</div>
-    <div class="kpi-val" id="kv6">119</div>
-    <div class="kpi-sub">Incluye seguro y seguro + $1 APF</div>
+    <div class="kpi-val" id="kv6">141</div>
+    <div class="kpi-sub" id="ks6">Incluye seguro y seguro + $1 APF</div>
   </div>
   <div class="kpi-card">
     <div class="kpi-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c2.8.4 5 2.8 5 5.8"/></svg></div>
     <div class="kpi-label">Parientes</div>
-    <div class="kpi-val" id="kv7">197</div>
-    <div class="kpi-sub">Descuentos de parientes aplicados</div>
+    <div class="kpi-val" id="kv7">198</div>
+    <div class="kpi-sub" id="ks7">Descuentos de parientes aplicados</div>
   </div>
 </div>
 
@@ -288,7 +288,7 @@ tr:hover td{background:rgba(201,168,76,.04)}
       <div class="donut-chart-area">
         <canvas id="chartDonut"></canvas>
         <div class="donut-center">
-          <div class="donut-center-val">$37.8K</div>
+          <div class="donut-center-val" id="donutTot"></div>
           <div class="donut-center-lbl">TOTAL</div>
         </div>
       </div>
@@ -296,38 +296,36 @@ tr:hover td{background:rgba(201,168,76,.04)}
     </div>
   </div>
   <div class="panel">
-    <h3>Comparativo AM vs PM <span class="est-tag">Estimado</span></h3>
-    <p class="est-note">Reparto 52% / 48% aplicado a cada rubro. Falta cargar los montos reales por turno.</p>
+    <h3>Comparativo AM vs PM</h3>
     <div class="ampm-grid">
       <div class="ampm-card">
         <div class="ampm-badge am">TURNO AM</div>
-        <div class="ampm-val">$19,665</div>
-        <div class="ampm-sub">52.0% del total</div>
+        <div class="ampm-val" id="amVal"></div>
+        <div class="ampm-sub" id="amSub"></div>
       </div>
       <div class="ampm-card">
         <div class="ampm-badge pm">TURNO PM</div>
-        <div class="ampm-val">$18,153</div>
-        <div class="ampm-sub">48.0% del total</div>
+        <div class="ampm-val" id="pmVal"></div>
+        <div class="ampm-sub" id="pmSub"></div>
       </div>
     </div>
     <div style="position:relative;height:150px"><canvas id="chartAmPm"></canvas></div>
+    <p class="est-note" id="sinTurno" style="margin:10px 0 0"></p>
   </div>
   <div class="panel" style="display:flex;flex-direction:column;gap:14px">
     <div>
       <h3>Indicador de Eficiencia</h3>
       <div class="semaforo" role="img" aria-label="Estado: Excelente">
-        <div class="sem-item"><div class="sem-dot green"></div><div class="sem-label">Excelente</div></div>
-        <div class="sem-item"><div class="sem-dot yellow inactive"></div><div class="sem-label">Atención</div></div>
-        <div class="sem-item"><div class="sem-dot red inactive"></div><div class="sem-label">Crítico</div></div>
+        <div class="sem-item"><div class="sem-dot green" id="semG"></div><div class="sem-label">Excelente</div></div>
+        <div class="sem-item"><div class="sem-dot yellow inactive" id="semY"></div><div class="sem-label">Atención</div></div>
+        <div class="sem-item"><div class="sem-dot red inactive" id="semR"></div><div class="sem-label">Crítico</div></div>
       </div>
-      <div class="sem-val">96.4% — Eficiencia Óptima</div>
+      <div class="sem-val" id="semVal"></div>
+      <p class="est-note" id="semNote" style="margin:6px 0 0;text-align:center"></p>
     </div>
     <div>
       <h3>Alertas Automáticas</h3>
-      <div class="alert-item warn"><div class="alert-dot"></div><div class="alert-text"><span class="alert-strong">241</span> contribuciones menores registradas</div></div>
-      <div class="alert-item danger"><div class="alert-dot"></div><div class="alert-text"><span class="alert-strong">94</span> facturas anuladas en el período</div></div>
-      <div class="alert-item ok"><div class="alert-dot"></div><div class="alert-text">Libreta <span class="alert-strong">451-500</span> con recaudación máxima: <span class="alert-strong">$819.00</span></div></div>
-      <div class="alert-item danger"><div class="alert-dot"></div><div class="alert-text">Libreta <span class="alert-strong">2501-2550 anulados</span> — Revisar</div></div>
+      <div id="alertList"></div>
     </div>
   </div>
 </div>
@@ -362,6 +360,7 @@ tr:hover td{background:rgba(201,168,76,.04)}
       <option value="apf">APF</option>
       <option value="anulado">Anulados</option>
       <option value="contrib">Contrib. Menor</option>
+      <option value="recibos">Recibos</option>
       <option value="libreta">Libreta</option>
     </select>
   </div>
@@ -369,6 +368,7 @@ tr:hover td{background:rgba(201,168,76,.04)}
     <table>
       <thead><tr>
         <th onclick="setSortAndRender('libreta')">Libreta</th>
+        <th onclick="setSortAndRender('recibos')">Recibos</th>
         <th onclick="setSortAndRender('seguro')">Seguro $</th>
         <th onclick="setSortAndRender('apf')">APF $</th>
         <th onclick="setSortAndRender('actcul')">Act. Cult.</th>
@@ -390,15 +390,17 @@ tr:hover td{background:rgba(201,168,76,.04)}
 </div>
 </div>
 
-<div class="footer"><span>APF Instituto Fermín Naudeau</span> &nbsp;·&nbsp; Dashboard Ejecutivo 2026 &nbsp;·&nbsp; Consolidado Revisado — 36 alumnos adicionales</div>
+<div class="footer"><span>APF Instituto Fermín Naudeau</span> &nbsp;·&nbsp; Dashboard Ejecutivo 2026 &nbsp;·&nbsp; Fuente: CONSOLIDADO_REVISADO_2026.xlsx</div>
 
 
 <script>
-const DATA = [{"l": "001-50", "t": 753.0, "s": 276.0, "a": 132.0, "c": 92.0, "d": 92.0, "o": 92.0, "ap": 46.0, "e": 23.0, "an": 4, "cm": 0}, {"l": "51-100", "t": 783.0, "s": 288.0, "a": 135.0, "c": 96.0, "d": 96.0, "o": 96.0, "ap": 48.0, "e": 24.0, "an": 2, "cm": 0}, {"l": "101-150", "t": 756.0, "s": 276.0, "a": 135.0, "c": 92.0, "d": 92.0, "o": 92.0, "ap": 46.0, "e": 23.0, "an": 4, "cm": 0}, {"l": "151-200", "t": 792.0, "s": 288.0, "a": 144.0, "c": 96.0, "d": 96.0, "o": 96.0, "ap": 48.0, "e": 24.0, "an": 2, "cm": 0}, {"l": "201-250", "t": 740.0, "s": 276.0, "a": 132.0, "c": 88.0, "d": 88.0, "o": 88.0, "ap": 45.0, "e": 23.0, "an": 4, "cm": 0}, {"l": "251-300", "t": 808.0, "s": 300.0, "a": 144.0, "c": 96.0, "d": 98.0, "o": 96.0, "ap": 49.0, "e": 25.0, "an": 0, "cm": 2}, {"l": "301-350", "t": 806.0, "s": 300.0, "a": 138.0, "c": 98.0, "d": 98.0, "o": 98.0, "ap": 49.0, "e": 25.0, "an": 0, "cm": 1}, {"l": "351-400", "t": 798.0, "s": 294.0, "a": 144.0, "c": 96.0, "d": 96.0, "o": 96.0, "ap": 48.0, "e": 24.0, "an": 1, "cm": 0}, {"l": "401-450", "t": 792.0, "s": 288.0, "a": 144.0, "c": 96.0, "d": 96.0, "o": 96.0, "ap": 48.0, "e": 24.0, "an": 2, "cm": 0}, {"l": "451-500", "t": 819.0, "s": 300.0, "a": 144.0, "c": 100.0, "d": 100.0, "o": 100.0, "ap": 50.0, "e": 25.0, "an": 0, "cm": 0}, {"l": "501-550", "t": 769.5, "s": 282.0, "a": 135.0, "c": 94.0, "d": 94.0, "o": 94.0, "ap": 47.0, "e": 23.5, "an": 3, "cm": 0}, {"l": "551-600", "t": 781.5, "s": 288.0, "a": 141.0, "c": 94.0, "d": 94.0, "o": 94.0, "ap": 47.0, "e": 23.5, "an": 2, "cm": 0}, {"l": "601-650", "t": 783.0, "s": 288.0, "a": 135.0, "c": 96.0, "d": 96.0, "o": 96.0, "ap": 48.0, "e": 24.0, "an": 2, "cm": 0}, {"l": "651-700", "t": 721.5, "s": 276.0, "a": 123.0, "c": 86.0, "d": 86.0, "o": 86.0, "ap": 43.0, "e": 21.5, "an": 4, "cm": 3}, {"l": "701-750", "t": 757.0, "s": 288.0, "a": 123.0, "c": 92.0, "d": 92.0, "o": 92.0, "ap": 46.0, "e": 24.0, "an": 2, "cm": 2}, {"l": "751-800", "t": 757.0, "s": 288.0, "a": 123.0, "c": 92.0, "d": 92.0, "o": 92.0, "ap": 46.0, "e": 24.0, "an": 2, "cm": 2}, {"l": "821-850", "t": 465.5, "s": 180.0, "a": 74.0, "c": 56.0, "d": 56.0, "o": 56.0, "ap": 29.0, "e": 14.5, "an": 0, "cm": 2}, {"l": "851-900", "t": 301.5, "s": 114.0, "a": 45.0, "c": 38.0, "d": 38.0, "o": 38.0, "ap": 19.0, "e": 9.5, "an": 0, "cm": 0}, {"l": "901-950", "t": 759.5, "s": 276.0, "a": 138.5, "c": 92.0, "d": 92.0, "o": 92.0, "ap": 46.0, "e": 23.0, "an": 4, "cm": 0}, {"l": "951-1000", "t": 724.5, "s": 300.0, "a": 108.0, "c": 82.0, "d": 82.0, "o": 82.0, "ap": 46.0, "e": 24.5, "an": 0, "cm": 9}, {"l": "1001-1050", "t": 803.0, "s": 300.0, "a": 135.0, "c": 98.0, "d": 98.0, "o": 98.0, "ap": 49.0, "e": 25.0, "an": 0, "cm": 1}, {"l": "1051-1100", "t": 732.5, "s": 276.0, "a": 123.0, "c": 90.0, "d": 88.0, "o": 88.0, "ap": 45.0, "e": 22.5, "an": 4, "cm": 3}, {"l": "1101-1150", "t": 725.0, "s": 294.0, "a": 120.0, "c": 82.0, "d": 82.0, "o": 82.0, "ap": 44.0, "e": 21.0, "an": 1, "cm": 8}, {"l": "1151-1200", "t": 722.5, "s": 300.0, "a": 120.0, "c": 80.0, "d": 80.0, "o": 80.0, "ap": 41.0, "e": 21.5, "an": 0, "cm": 10}, {"l": "1201-1250", "t": 753.5, "s": 294.0, "a": 136.0, "c": 86.0, "d": 86.0, "o": 86.0, "ap": 43.0, "e": 22.5, "an": 1, "cm": 6}, {"l": "1251-1300", "t": 754.0, "s": 282.0, "a": 126.0, "c": 92.0, "d": 92.0, "o": 92.0, "ap": 47.0, "e": 23.0, "an": 3, "cm": 1}, {"l": "1301-1350", "t": 747.5, "s": 300.0, "a": 120.0, "c": 86.0, "d": 90.0, "o": 86.0, "ap": 44.0, "e": 21.5, "an": 0, "cm": 7}, {"l": "1351-1400", "t": 766.5, "s": 288.0, "a": 126.0, "c": 94.0, "d": 94.0, "o": 94.0, "ap": 47.0, "e": 23.5, "an": 2, "cm": 1}, {"l": "1401-1450", "t": 671.5, "s": 264.0, "a": 116.0, "c": 76.0, "d": 76.0, "o": 78.0, "ap": 40.0, "e": 21.5, "an": 5, "cm": 8}, {"l": "1451-1500", "t": 790.0, "s": 294.0, "a": 135.0, "c": 96.0, "d": 96.0, "o": 96.0, "ap": 49.0, "e": 24.0, "an": 1, "cm": 1}, {"l": "1501-1550", "t": 746.0, "s": 288.0, "a": 128.0, "c": 88.0, "d": 88.0, "o": 88.0, "ap": 44.0, "e": 22.0, "an": 2, "cm": 4}, {"l": "1551-1660", "t": 713.0, "s": 282.0, "a": 123.0, "c": 82.0, "d": 82.0, "o": 82.0, "ap": 41.0, "e": 21.0, "an": 3, "cm": 6}, {"l": "1601-1650", "t": 727.5, "s": 294.0, "a": 124.0, "c": 82.0, "d": 82.0, "o": 82.0, "ap": 42.0, "e": 21.5, "an": 1, "cm": 8}, {"l": "1651-1700", "t": 728.5, "s": 300.0, "a": 126.0, "c": 80.0, "d": 80.0, "o": 80.0, "ap": 41.0, "e": 21.5, "an": 0, "cm": 10}, {"l": "1701-1750", "t": 748.5, "s": 288.0, "a": 114.0, "c": 92.0, "d": 92.0, "o": 92.0, "ap": 47.0, "e": 23.5, "an": 2, "cm": 2}, {"l": "1751-1800", "t": 705.5, "s": 276.0, "a": 118.0, "c": 84.0, "d": 84.0, "o": 84.0, "ap": 43.0, "e": 21.5, "an": 3, "cm": 6}, {"l": "1801-1850", "t": 768.0, "s": 294.0, "a": 129.0, "c": 92.0, "d": 92.0, "o": 92.0, "ap": 46.0, "e": 23.0, "an": 1, "cm": 3}, {"l": "1851-1900", "t": 793.0, "s": 294.0, "a": 138.0, "c": 96.0, "d": 96.0, "o": 96.0, "ap": 49.0, "e": 24.0, "an": 0, "cm": 3}, {"l": "1901-1950", "t": 731.5, "s": 288.0, "a": 118.0, "c": 86.0, "d": 86.0, "o": 86.0, "ap": 45.0, "e": 22.5, "an": 2, "cm": 5}, {"l": "1951-2000", "t": 739.0, "s": 294.0, "a": 130.0, "c": 84.0, "d": 84.0, "o": 84.0, "ap": 42.0, "e": 21.0, "an": 1, "cm": 7}, {"l": "2001-2050", "t": 724.5, "s": 276.0, "a": 113.0, "c": 90.0, "d": 90.0, "o": 90.0, "ap": 43.0, "e": 22.5, "an": 3, "cm": 3}, {"l": "2051-2100", "t": 737.5, "s": 288.0, "a": 127.0, "c": 86.0, "d": 86.0, "o": 86.0, "ap": 43.0, "e": 21.5, "an": 2, "cm": 5}, {"l": "2101-2150", "t": 727.5, "s": 294.0, "a": 123.0, "c": 82.0, "d": 82.0, "o": 84.0, "ap": 42.0, "e": 20.5, "an": 1, "cm": 8}, {"l": "2151-2200", "t": 719.5, "s": 300.0, "a": 120.0, "c": 80.0, "d": 80.0, "o": 80.0, "ap": 40.0, "e": 19.5, "an": 0, "cm": 11}, {"l": "2201-2250", "t": 675.5, "s": 270.0, "a": 109.0, "c": 79.0, "d": 79.0, "o": 79.0, "ap": 40.0, "e": 19.5, "an": 2, "cm": 11}, {"l": "2251-2300", "t": 599.5, "s": 258.0, "a": 96.0, "c": 67.0, "d": 65.0, "o": 65.0, "ap": 32.0, "e": 16.5, "an": 5, "cm": 14}, {"l": "2301-2350", "t": 650.5, "s": 288.0, "a": 107.0, "c": 68.0, "d": 66.0, "o": 68.0, "ap": 35.0, "e": 18.5, "an": 1, "cm": 17}, {"l": "2351-2400", "t": 707.5, "s": 288.0, "a": 107.0, "c": 86.0, "d": 82.0, "o": 84.0, "ap": 40.0, "e": 20.5, "an": 0, "cm": 10}, {"l": "2401-2450", "t": 587.5, "s": 276.0, "a": 98.0, "c": 57.0, "d": 56.0, "o": 58.0, "ap": 28.0, "e": 14.5, "an": 3, "cm": 20}, {"l": "2451-2500", "t": 711.5, "s": 276.0, "a": 112.0, "c": 80.0, "d": 100.0, "o": 80.0, "ap": 43.0, "e": 20.5, "an": 3, "cm": 7}, {"l": "2501-2550", "t": 650.0, "s": 276.0, "a": 104.0, "c": 70.0, "d": 72.0, "o": 74.0, "ap": 36.0, "e": 18.0, "an": 4, "cm": 11}, {"l": "2701-2750", "t": 793.0, "s": 294.0, "a": 138.0, "c": 96.0, "d": 96.0, "o": 96.0, "ap": 49.0, "e": 24.0, "an": 0, "cm": 3}];
-const TOTAL = 37818.0;
+const DATA = [{"l": "001-50", "n": 46, "s": 276.0, "a": 132.0, "c": 92.0, "d": 92.0, "o": 92.0, "ap": 46.0, "e": 23.0, "t": 753.0, "an": 4, "cm": 0}, {"l": "51-100", "n": 48, "s": 288.0, "a": 135.0, "c": 96.0, "d": 96.0, "o": 96.0, "ap": 48.0, "e": 24.0, "t": 783.0, "an": 2, "cm": 0}, {"l": "101-150", "n": 46, "s": 276.0, "a": 135.0, "c": 92.0, "d": 92.0, "o": 92.0, "ap": 46.0, "e": 23.0, "t": 756.0, "an": 4, "cm": 0}, {"l": "151-200", "n": 48, "s": 288.0, "a": 144.0, "c": 96.0, "d": 96.0, "o": 96.0, "ap": 48.0, "e": 24.0, "t": 792.0, "an": 2, "cm": 0}, {"l": "201-250", "n": 46, "s": 276.0, "a": 132.0, "c": 88.0, "d": 88.0, "o": 88.0, "ap": 45.0, "e": 23.0, "t": 740.0, "an": 4, "cm": 2}, {"l": "251-300", "n": 50, "s": 300.0, "a": 144.0, "c": 96.0, "d": 98.0, "o": 96.0, "ap": 49.0, "e": 25.0, "t": 808.0, "an": 0, "cm": 2}, {"l": "301-350", "n": 50, "s": 300.0, "a": 138.0, "c": 98.0, "d": 98.0, "o": 98.0, "ap": 49.0, "e": 25.0, "t": 806.0, "an": 0, "cm": 1}, {"l": "351-400", "n": 49, "s": 294.0, "a": 144.0, "c": 96.0, "d": 96.0, "o": 96.0, "ap": 48.0, "e": 24.0, "t": 798.0, "an": 1, "cm": 1}, {"l": "401-450", "n": 48, "s": 288.0, "a": 144.0, "c": 96.0, "d": 96.0, "o": 96.0, "ap": 48.0, "e": 24.0, "t": 792.0, "an": 2, "cm": 0}, {"l": "451-500", "n": 50, "s": 300.0, "a": 144.0, "c": 100.0, "d": 100.0, "o": 100.0, "ap": 50.0, "e": 25.0, "t": 819.0, "an": 0, "cm": 0}, {"l": "501-550", "n": 47, "s": 282.0, "a": 135.0, "c": 94.0, "d": 94.0, "o": 94.0, "ap": 47.0, "e": 23.5, "t": 769.5, "an": 3, "cm": 0}, {"l": "551-600", "n": 48, "s": 288.0, "a": 141.0, "c": 94.0, "d": 94.0, "o": 94.0, "ap": 47.0, "e": 23.5, "t": 781.5, "an": 2, "cm": 0}, {"l": "601-650", "n": 48, "s": 288.0, "a": 135.0, "c": 96.0, "d": 96.0, "o": 96.0, "ap": 48.0, "e": 24.0, "t": 783.0, "an": 2, "cm": 0}, {"l": "651-700", "n": 46, "s": 276.0, "a": 123.0, "c": 86.0, "d": 86.0, "o": 86.0, "ap": 43.0, "e": 21.5, "t": 721.5, "an": 4, "cm": 3}, {"l": "701-750", "n": 48, "s": 288.0, "a": 117.0, "c": 88.0, "d": 88.0, "o": 88.0, "ap": 44.0, "e": 23.5, "t": 736.5, "an": 2, "cm": 4}, {"l": "751-800", "n": 48, "s": 288.0, "a": 123.0, "c": 92.0, "d": 92.0, "o": 92.0, "ap": 46.0, "e": 24.0, "t": 757.0, "an": 2, "cm": 2}, {"l": "801-820", "n": 20, "s": 120.0, "a": 48.0, "c": 36.0, "d": 37.0, "o": 37.0, "ap": 18.0, "e": 10.0, "t": 306.0, "an": 0, "cm": 2}, {"l": "821-850", "n": 30, "s": 180.0, "a": 74.0, "c": 56.0, "d": 56.0, "o": 56.0, "ap": 29.0, "e": 14.5, "t": 465.5, "an": 0, "cm": 2}, {"l": "851-881", "n": 29, "s": 174.0, "a": 81.0, "c": 56.0, "d": 56.0, "o": 56.0, "ap": 28.0, "e": 14.5, "t": 465.5, "an": 2, "cm": 1}, {"l": "882-900", "n": 19, "s": 114.0, "a": 45.0, "c": 38.0, "d": 38.0, "o": 38.0, "ap": 19.0, "e": 9.5, "t": 301.5, "an": 0, "cm": 0}, {"l": "901-950", "n": 46, "s": 276.0, "a": 138.5, "c": 92.0, "d": 92.0, "o": 92.0, "ap": 46.0, "e": 23.0, "t": 759.5, "an": 4, "cm": 0}, {"l": "951-1000", "n": 50, "s": 300.0, "a": 108.0, "c": 82.0, "d": 82.0, "o": 82.0, "ap": 46.0, "e": 24.5, "t": 724.5, "an": 0, "cm": 9}, {"l": "1001-1050", "n": 50, "s": 300.0, "a": 135.0, "c": 98.0, "d": 98.0, "o": 98.0, "ap": 49.0, "e": 25.0, "t": 803.0, "an": 0, "cm": 1}, {"l": "1051-1100", "n": 46, "s": 276.0, "a": 123.0, "c": 90.0, "d": 88.0, "o": 88.0, "ap": 45.0, "e": 22.5, "t": 732.5, "an": 4, "cm": 3}, {"l": "1101-1150", "n": 49, "s": 294.0, "a": 120.0, "c": 82.0, "d": 82.0, "o": 82.0, "ap": 44.0, "e": 21.0, "t": 725.0, "an": 1, "cm": 8}, {"l": "1151-1200", "n": 50, "s": 300.0, "a": 120.0, "c": 80.0, "d": 80.0, "o": 80.0, "ap": 41.0, "e": 21.5, "t": 722.5, "an": 0, "cm": 10}, {"l": "1201-1250", "n": 49, "s": 294.0, "a": 136.0, "c": 86.0, "d": 86.0, "o": 86.0, "ap": 43.0, "e": 22.5, "t": 753.5, "an": 1, "cm": 6}, {"l": "1251-1300", "n": 47, "s": 282.0, "a": 126.0, "c": 92.0, "d": 92.0, "o": 92.0, "ap": 47.0, "e": 23.0, "t": 754.0, "an": 3, "cm": 1}, {"l": "1301-1350", "n": 50, "s": 300.0, "a": 120.0, "c": 86.0, "d": 90.0, "o": 86.0, "ap": 44.0, "e": 21.5, "t": 747.5, "an": 0, "cm": 7}, {"l": "1351-1400", "n": 48, "s": 288.0, "a": 126.0, "c": 94.0, "d": 94.0, "o": 94.0, "ap": 47.0, "e": 23.5, "t": 766.5, "an": 2, "cm": 1}, {"l": "1401-1450", "n": 45, "s": 264.0, "a": 116.0, "c": 76.0, "d": 76.0, "o": 78.0, "ap": 40.0, "e": 21.5, "t": 671.5, "an": 5, "cm": 8}, {"l": "1451-1500", "n": 49, "s": 294.0, "a": 135.0, "c": 96.0, "d": 96.0, "o": 96.0, "ap": 49.0, "e": 24.0, "t": 790.0, "an": 1, "cm": 1}, {"l": "1501-1550", "n": 48, "s": 288.0, "a": 128.0, "c": 88.0, "d": 88.0, "o": 88.0, "ap": 44.0, "e": 22.0, "t": 746.0, "an": 2, "cm": 4}, {"l": "1551-1600", "n": 47, "s": 282.0, "a": 123.0, "c": 82.0, "d": 82.0, "o": 82.0, "ap": 41.0, "e": 21.0, "t": 713.0, "an": 3, "cm": 6}, {"l": "1601-1650", "n": 49, "s": 294.0, "a": 124.0, "c": 82.0, "d": 82.0, "o": 82.0, "ap": 42.0, "e": 21.5, "t": 727.5, "an": 1, "cm": 8}, {"l": "1651-1700", "n": 50, "s": 300.0, "a": 126.0, "c": 80.0, "d": 80.0, "o": 80.0, "ap": 41.0, "e": 21.5, "t": 728.5, "an": 0, "cm": 10}, {"l": "1701-1750", "n": 48, "s": 288.0, "a": 114.0, "c": 92.0, "d": 92.0, "o": 92.0, "ap": 47.0, "e": 23.5, "t": 748.5, "an": 2, "cm": 2}, {"l": "1751-1800", "n": 47, "s": 276.0, "a": 113.0, "c": 84.0, "d": 84.0, "o": 84.0, "ap": 43.0, "e": 21.5, "t": 705.5, "an": 3, "cm": 6}, {"l": "1801-1850", "n": 49, "s": 294.0, "a": 129.0, "c": 92.0, "d": 92.0, "o": 92.0, "ap": 46.0, "e": 23.0, "t": 768.0, "an": 1, "cm": 3}, {"l": "1851-1900", "n": 50, "s": 294.0, "a": 138.0, "c": 96.0, "d": 96.0, "o": 96.0, "ap": 49.0, "e": 24.0, "t": 793.0, "an": 0, "cm": 3}, {"l": "1901-1950", "n": 48, "s": 288.0, "a": 118.0, "c": 86.0, "d": 86.0, "o": 86.0, "ap": 45.0, "e": 22.5, "t": 731.5, "an": 2, "cm": 5}, {"l": "1951-2000", "n": 49, "s": 294.0, "a": 130.0, "c": 84.0, "d": 84.0, "o": 84.0, "ap": 42.0, "e": 21.0, "t": 739.0, "an": 1, "cm": 7}, {"l": "2001-2050", "n": 47, "s": 276.0, "a": 113.0, "c": 90.0, "d": 90.0, "o": 90.0, "ap": 43.0, "e": 22.5, "t": 724.5, "an": 3, "cm": 3}, {"l": "2051-2100", "n": 48, "s": 288.0, "a": 127.0, "c": 86.0, "d": 86.0, "o": 86.0, "ap": 43.0, "e": 21.5, "t": 737.5, "an": 2, "cm": 5}, {"l": "2101-2150", "n": 49, "s": 294.0, "a": 123.0, "c": 82.0, "d": 82.0, "o": 84.0, "ap": 42.0, "e": 20.5, "t": 727.5, "an": 1, "cm": 8}, {"l": "2151-2200", "n": 50, "s": 300.0, "a": 120.0, "c": 80.0, "d": 80.0, "o": 80.0, "ap": 40.0, "e": 19.5, "t": 719.5, "an": 0, "cm": 11}, {"l": "2201-2250", "n": 48, "s": 270.0, "a": 109.0, "c": 79.0, "d": 79.0, "o": 79.0, "ap": 40.0, "e": 19.5, "t": 675.5, "an": 2, "cm": 11}, {"l": "2251-2300", "n": 45, "s": 258.0, "a": 96.0, "c": 67.0, "d": 65.0, "o": 65.0, "ap": 32.0, "e": 16.5, "t": 599.5, "an": 5, "cm": 14}, {"l": "2301-2350", "n": 49, "s": 288.0, "a": 107.0, "c": 68.0, "d": 66.0, "o": 68.0, "ap": 35.0, "e": 18.5, "t": 650.5, "an": 1, "cm": 17}, {"l": "2351-2400", "n": 50, "s": 288.0, "a": 107.0, "c": 86.0, "d": 82.0, "o": 84.0, "ap": 40.0, "e": 20.5, "t": 707.5, "an": 0, "cm": 10}, {"l": "2401-2450", "n": 47, "s": 276.0, "a": 98.0, "c": 57.0, "d": 56.0, "o": 58.0, "ap": 28.0, "e": 14.5, "t": 587.5, "an": 3, "cm": 20}, {"l": "2451-2500", "n": 47, "s": 276.0, "a": 112.0, "c": 80.0, "d": 100.0, "o": 80.0, "ap": 43.0, "e": 20.5, "t": 711.5, "an": 3, "cm": 7}, {"l": "2501-2550", "n": 46, "s": 276.0, "a": 104.0, "c": 70.0, "d": 72.0, "o": 74.0, "ap": 36.0, "e": 18.0, "t": 650.0, "an": 4, "cm": 11}, {"l": "2551-2600", "n": 16, "s": 90.0, "a": 46.0, "c": 30.0, "d": 27.0, "o": 28.0, "ap": 14.0, "e": 6.0, "t": 241.0, "an": 1, "cm": 2}, {"l": "2701-2750", "n": 50, "s": 300.0, "a": 125.0, "c": 78.0, "d": 79.0, "o": 78.0, "ap": 43.0, "e": 22.0, "t": 725.0, "an": 0, "cm": 11}];
+const SUMMARY = {"am": {"s": 8592.0, "a": 3676.5, "c": 2577.0, "d": 2590.0, "o": 2579.0, "ap": 1308.0, "e": 659.0, "t": 21981.5}, "pm": {"s": 6390.0, "a": 2847.0, "c": 1964.0, "d": 1969.0, "o": 1968.0, "ap": 991.0, "e": 501.0, "t": 16630.0}, "alumnosAM": 1440, "alumnosPM": 1071, "cm": 259, "par": 198, "soloSeg": 141, "an": 97, "valid": 2520, "sinTurno": {"n": 9, "t": 130.5}};
+const RK=['s','a','c','d','o','ap','e'];
+const TOTAL = DATA.reduce((x,r)=>x+r.t,0);
 const COLORS = ['#3B82C4','#C9A84C','#8FB4E3','#E8CF85','#25578F','#8C7333','#C5CFDC'];
 const RUBROS = ['Seguro','APF','Act. Cult.','Delegación','Olimpiadas','Apoyo Ec.','Enfermería'];
-const VALS   = [14640.0, 6396.5, 4459.0, 4476.0, 4462.0, 2254.0, 1135.5];
+const VALS   = RK.map(k=>DATA.reduce((x,r)=>x+r[k],0));
 
 // Formato de montos: siempre 2 decimales y separador de miles
 const money=n=>'$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
@@ -421,8 +423,8 @@ new Chart(document.getElementById('chartDonut'),{
 });
 
 // AM/PM bar
-const amVals = VALS.map(v=>+(v*0.52).toFixed(2));
-const pmVals = VALS.map(v=>+(v*0.48).toFixed(2));
+const amVals = RK.map(k=>SUMMARY.am[k]);
+const pmVals = RK.map(k=>SUMMARY.pm[k]);
 new Chart(document.getElementById('chartAmPm'),{
   type:'bar',
   data:{labels:['Seg.','APF','Act.C.','Deleg.','Olimp.','Apoyo','Enfer.'],datasets:[
@@ -432,19 +434,48 @@ new Chart(document.getElementById('chartAmPm'),{
   options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:true,labels:{color:'#B8C4D6',font:{size:10},boxWidth:10}}},scales:{x:{ticks:{color:'#B8C4D6',font:{size:9}},grid:{display:false}},y:{ticks:{color:'#B8C4D6',font:{size:9},callback:v=>'$'+v},grid:{color:'rgba(255,255,255,.05)'}}}}
 });
 
-// Recaudación por libreta (barras: las libretas son categorías, no meses)
-const medT=[...DATA.map(d=>d.t)].sort((a,b)=>a-b)[Math.floor(DATA.length/2)];
-const isLow=d=>d.t<medT*0.85;
+// Recaudación por libreta (barras; las libretas con menos recibos se marcan como parciales)
+const FULL=45;
+const isPartial=d=>(d.n+d.an)<FULL;
 new Chart(document.getElementById('chartTrend'),{
   type:'bar',
-  data:{labels:DATA.map(d=>d.l),datasets:[{label:'Total',data:DATA.map(d=>d.t),backgroundColor:DATA.map(d=>isLow(d)?'#E57368':'rgba(201,168,76,.75)'),borderRadius:2,barPercentage:.85,categoryPercentage:.9}]},
-  options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:ctx=>' '+money(ctx.parsed.y)+(isLow(DATA[ctx.dataIndex])?' · bajo lo normal':'')}}},scales:{x:{ticks:{color:'#B8C4D6',font:{size:8},maxTicksLimit:14,maxRotation:45},grid:{display:false}},y:{beginAtZero:true,ticks:{color:'#B8C4D6',font:{size:9},callback:v=>'$'+v},grid:{color:'rgba(255,255,255,.04)'}}}}
+  data:{labels:DATA.map(d=>d.l),datasets:[{label:'Total',data:DATA.map(d=>d.t),backgroundColor:DATA.map(d=>isPartial(d)?'rgba(143,180,227,.55)':'rgba(201,168,76,.75)'),borderRadius:2,barPercentage:.85,categoryPercentage:.9}]},
+  options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:ctx=>{const r=DATA[ctx.dataIndex];return [' '+money(r.t),' '+r.n+' recibos · promedio '+money(r.t/r.n)];}}}},scales:{x:{ticks:{color:'#B8C4D6',font:{size:8},maxTicksLimit:14,maxRotation:45},grid:{display:false}},y:{beginAtZero:true,ticks:{color:'#B8C4D6',font:{size:9},callback:v=>'$'+v},grid:{color:'rgba(255,255,255,.04)'}}}}
 });
-const lows=DATA.filter(isLow);
-document.getElementById('trendNote').innerHTML=lows.length
-  ? `<span class="trend-dot"></span>${lows.length} libreta${lows.length>1?'s':''} por debajo del 85% de la mediana (${money(medT)}): <strong>${lows.map(d=>d.l+' ('+money(d.t)+')').join(', ')}</strong>`
-  : `Todas las libretas están cerca de la mediana (${money(medT)}).`;
+const parts=DATA.filter(isPartial);
+document.getElementById('trendNote').innerHTML=parts.length
+  ? `<span class="trend-dot"></span>Libretas parciales (menos de ${FULL} recibos), por eso su total es menor: <strong>${parts.map(d=>d.l+' ('+(d.n+d.an)+')').join(', ')}</strong>`
+  : '';
 
+// Resumen calculado desde los datos
+const pctOf=(a,b)=>(b?a/b*100:0).toFixed(1)+'%';
+const alumnos=SUMMARY.alumnosAM+SUMMARY.alumnosPM;
+const setTxt=(id,t)=>{const el=document.getElementById(id);if(el)el.textContent=t;};
+setTxt('ks0',DATA.length+' libretas · '+SUMMARY.valid.toLocaleString()+' recibos válidos');
+setTxt('ks1',pctOf(VALS[0],TOTAL)+' del total recaudado');
+setTxt('ks2',pctOf(VALS[1],TOTAL)+' del total recaudado');
+setTxt('ks3',pctOf(SUMMARY.alumnosAM,alumnos)+' de los alumnos con turno');
+setTxt('ks4',pctOf(SUMMARY.alumnosPM,alumnos)+' de los alumnos con turno');
+setTxt('amVal',money(SUMMARY.am.t)); setTxt('amSub',pctOf(SUMMARY.am.t,TOTAL)+' del total');
+setTxt('pmVal',money(SUMMARY.pm.t)); setTxt('pmSub',pctOf(SUMMARY.pm.t,TOTAL)+' del total');
+if(SUMMARY.sinTurno.n) setTxt('sinTurno',SUMMARY.sinTurno.n+' recibos sin turno registrado ('+money(SUMMARY.sinTurno.t)+') no entran en el comparativo.');
+const emit=SUMMARY.valid+SUMMARY.an, efic=SUMMARY.valid/emit*100;
+const lvl=efic>=95?'G':efic>=90?'Y':'R';
+['G','Y','R'].forEach(k=>document.getElementById('sem'+k).classList.toggle('inactive',k!==lvl));
+document.querySelector('.semaforo').setAttribute('aria-label','Estado: '+({G:'Excelente',Y:'Atención',R:'Crítico'})[lvl]);
+setTxt('semVal',efic.toFixed(1)+'% — '+({G:'Eficiencia óptima',Y:'Requiere atención',R:'Estado crítico'})[lvl]);
+setTxt('semNote','Recibos válidos / recibos emitidos ('+SUMMARY.valid.toLocaleString()+' de '+emit.toLocaleString()+')');
+const topL=[...DATA].sort((a,b)=>b.t-a.t)[0], maxAn=[...DATA].sort((a,b)=>b.an-a.an)[0];
+const AL=[
+  ['warn',`<span class="alert-strong">${SUMMARY.cm}</span> contribuciones menores registradas`],
+  ['danger',`<span class="alert-strong">${SUMMARY.an}</span> facturas anuladas en el período`],
+  ['danger',`Libreta <span class="alert-strong">${maxAn.l}</span> con más anulados: <span class="alert-strong">${maxAn.an}</span> — revisar`],
+  ['ok',`Libreta <span class="alert-strong">${topL.l}</span> con recaudación máxima: <span class="alert-strong">${money(topL.t)}</span>`]
+];
+if(SUMMARY.sinTurno.n) AL.push(['warn',`<span class="alert-strong">${SUMMARY.sinTurno.n}</span> recibos sin turno registrado`]);
+document.getElementById('alertList').innerHTML=AL.map(([c,t])=>`<div class="alert-item ${c}"><div class="alert-dot"></div><div class="alert-text">${t}</div></div>`).join('');
+
+setTxt('donutTot','$'+(TOTAL/1000).toFixed(1)+'K');
 // Ranking
 const top8=[...DATA].sort((a,b)=>b.t-a.t).slice(0,8);
 const maxT=top8[0].t;
@@ -468,8 +499,8 @@ function getFiltered(){
     else if(st==='danger') me=d.an>5;
     return mq&&me;
   }).sort((a,b)=>{
-    const ka=sortKey==='total'?a.t:sortKey==='seguro'?a.s:sortKey==='apf'?a.a:sortKey==='actcul'?a.c:sortKey==='deleg'?a.d:sortKey==='olimp'?a.o:sortKey==='apoyo'?a.ap:sortKey==='enfer'?a.e:sortKey==='anulado'?a.an:sortKey==='contrib'?a.cm:a.l;
-    const kb=sortKey==='total'?b.t:sortKey==='seguro'?b.s:sortKey==='apf'?b.a:sortKey==='actcul'?b.c:sortKey==='deleg'?b.d:sortKey==='olimp'?b.o:sortKey==='apoyo'?b.ap:sortKey==='enfer'?b.e:sortKey==='anulado'?b.an:sortKey==='contrib'?b.cm:b.l;
+    const ka=sortKey==='total'?a.t:sortKey==='seguro'?a.s:sortKey==='apf'?a.a:sortKey==='actcul'?a.c:sortKey==='deleg'?a.d:sortKey==='olimp'?a.o:sortKey==='apoyo'?a.ap:sortKey==='enfer'?a.e:sortKey==='anulado'?a.an:sortKey==='contrib'?a.cm:sortKey==='recibos'?a.n:a.l;
+    const kb=sortKey==='total'?b.t:sortKey==='seguro'?b.s:sortKey==='apf'?b.a:sortKey==='actcul'?b.c:sortKey==='deleg'?b.d:sortKey==='olimp'?b.o:sortKey==='apoyo'?b.ap:sortKey==='enfer'?b.e:sortKey==='anulado'?b.an:sortKey==='contrib'?b.cm:sortKey==='recibos'?b.n:b.l;
     if(typeof ka==='string') return sortAsc?ka.localeCompare(kb):kb.localeCompare(ka);
     return sortAsc?ka-kb:kb-ka;
   });
@@ -481,7 +512,7 @@ function drawTable(){
   const rows=getFiltered();
   const start=(currentPage-1)*PER_PAGE;
   const page=rows.slice(start,start+PER_PAGE);
-  document.getElementById('tableBody').innerHTML=page.map(r=>`<tr><td><strong>${r.l}</strong></td><td class="num">${money(r.s)}</td><td class="num">${money(r.a)}</td><td class="num">${money(r.c)}</td><td class="num">${money(r.d)}</td><td class="num">${money(r.o)}</td><td class="num">${money(r.ap)}</td><td class="num">${money(r.e)}</td><td class="num"><strong>${money(r.t)}</strong></td><td class="num">${pillAn(r.an)}</td><td class="num">${pillCm(r.cm)}</td></tr>`).join('');
+  document.getElementById('tableBody').innerHTML=page.map(r=>`<tr><td><strong>${r.l}</strong></td><td class="num">${r.n}</td><td class="num">${money(r.s)}</td><td class="num">${money(r.a)}</td><td class="num">${money(r.c)}</td><td class="num">${money(r.d)}</td><td class="num">${money(r.o)}</td><td class="num">${money(r.ap)}</td><td class="num">${money(r.e)}</td><td class="num"><strong>${money(r.t)}</strong></td><td class="num">${pillAn(r.an)}</td><td class="num">${pillCm(r.cm)}</td></tr>`).join('');
   document.getElementById('pgInfo').textContent=`Mostrando ${start+1}-${Math.min(start+PER_PAGE,rows.length)} de ${rows.length} libretas`;
   const tp=Math.ceil(rows.length/PER_PAGE);
   document.getElementById('paginationDiv').innerHTML=Array.from({length:tp},(_,i)=>`<button class="pg-btn${i+1===currentPage?' active':''}" onclick="goPage(${i+1})">${i+1}</button>`).join('');
@@ -498,7 +529,7 @@ function exportarPDF(){
   style.textContent='@media print{.header .ctrl-group,.pdf-btn,.pagination,#paginationDiv,.table-controls,.kpi-tooltip,.pg-info{display:none!important}body{background:#0B1E3F!important}.header{position:relative!important}@page{size:A4 landscape;margin:12mm}}';
   document.head.appendChild(style);
   const tbody=document.getElementById('tableBody'),old=tbody.innerHTML;
-  tbody.innerHTML=getFiltered().map(r=>`<tr><td><strong>${r.l}</strong></td><td class="num">${money(r.s)}</td><td class="num">${money(r.a)}</td><td class="num">${money(r.c)}</td><td class="num">${money(r.d)}</td><td class="num">${money(r.o)}</td><td class="num">${money(r.ap)}</td><td class="num">${money(r.e)}</td><td class="num"><strong>${money(r.t)}</strong></td><td class="num">${pillAn(r.an)}</td><td class="num">${pillCm(r.cm)}</td></tr>`).join('');
+  tbody.innerHTML=getFiltered().map(r=>`<tr><td><strong>${r.l}</strong></td><td class="num">${r.n}</td><td class="num">${money(r.s)}</td><td class="num">${money(r.a)}</td><td class="num">${money(r.c)}</td><td class="num">${money(r.d)}</td><td class="num">${money(r.o)}</td><td class="num">${money(r.ap)}</td><td class="num">${money(r.e)}</td><td class="num"><strong>${money(r.t)}</strong></td><td class="num">${pillAn(r.an)}</td><td class="num">${pillCm(r.cm)}</td></tr>`).join('');
   window.print();
   setTimeout(()=>{tbody.innerHTML=old;const ps=document.getElementById('ps');if(ps)ps.remove();},1000);
 }
@@ -518,14 +549,14 @@ function animateCounter(el,target,prefix,suffix,dur,isMoney){
 }
 window.addEventListener('load',()=>{
   const targets=[
-    {id:'kv0',v:37818.0,pre:'$',suf:''},
-    {id:'kv1',v:14640.0,pre:'$',suf:''},
-    {id:'kv2',v:6396.5,pre:'$',suf:''},
-    {id:'kv3',v:1496,pre:'',suf:''},
-    {id:'kv4',v:1071,pre:'',suf:''},
-    {id:'kv5',v:241,pre:'',suf:''},
-    {id:'kv6',v:119,pre:'',suf:''},
-    {id:'kv7',v:197,pre:'',suf:''},
+    {id:'kv0',v:TOTAL,pre:'$',suf:''},
+    {id:'kv1',v:VALS[0],pre:'$',suf:''},
+    {id:'kv2',v:VALS[1],pre:'$',suf:''},
+    {id:'kv3',v:SUMMARY.alumnosAM,pre:'',suf:''},
+    {id:'kv4',v:SUMMARY.alumnosPM,pre:'',suf:''},
+    {id:'kv5',v:SUMMARY.cm,pre:'',suf:''},
+    {id:'kv6',v:SUMMARY.soloSeg,pre:'',suf:''},
+    {id:'kv7',v:SUMMARY.par,pre:'',suf:''},
   ];
   targets.forEach((t,i)=>{
     const el=document.getElementById(t.id);
