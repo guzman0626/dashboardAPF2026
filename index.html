@@ -18,7 +18,7 @@
 body{background:var(--navy);font-family:'Lato',sans-serif;color:var(--white);min-height:100vh;font-size:14px}
 
 /* HEADER */
-.header{background:linear-gradient(90deg,var(--navy) 0%,var(--navy2) 60%,var(--navy3) 100%);border-bottom:1px solid var(--gold);padding:0 2rem;display:flex;align-items:center;gap:1.5rem;height:72px;position:sticky;top:0;z-index:100}
+.header{background:linear-gradient(90deg,var(--navy) 0%,var(--navy2) 60%,var(--navy3) 100%);border-bottom:1px solid var(--gold);padding:10px 2rem;display:flex;align-items:center;gap:1.5rem;min-height:72px;flex-wrap:wrap;position:sticky;top:0;z-index:100}
 .header img{width:48px;height:48px;object-fit:contain;filter:drop-shadow(0 0 8px rgba(201,168,76,.5))}
 .header-titles{flex:1}
 .header-titles h1{font-family:'Cinzel',serif;font-size:15px;font-weight:700;color:var(--gold2);letter-spacing:.12em;text-transform:uppercase}
@@ -38,7 +38,7 @@ body{background:var(--navy);font-family:'Lato',sans-serif;color:var(--white);min
 .section-label::after{content:'';flex:1;height:1px;background:var(--border)}
 
 /* KPI */
-.kpi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:1.5rem}
+.kpi-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:1.5rem}
 .kpi-card{background:var(--glass);border:1px solid var(--border);border-radius:10px;padding:18px 20px;position:relative;overflow:hidden;transition:border-color .2s;cursor:pointer}
 .kpi-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.5}
 .kpi-card.accent{border-color:var(--gold)}
@@ -46,18 +46,18 @@ body{background:var(--navy);font-family:'Lato',sans-serif;color:var(--white);min
 .kpi-card:hover{border-color:rgba(201,168,76,.4)}
 .kpi-icon{width:32px;height:32px;border-radius:8px;background:rgba(201,168,76,.12);display:flex;align-items:center;justify-content:center;margin-bottom:10px;font-size:15px}
 .kpi-label{font-size:10px;letter-spacing:.1em;color:var(--muted);text-transform:uppercase;margin-bottom:4px}
-.kpi-val{font-size:26px;font-weight:700;color:var(--white);line-height:1}
+.kpi-val{font-size:26px;font-weight:700;color:var(--white);line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
 .kpi-val.gold{color:var(--gold2)}
-.kpi-sub{font-size:10px;color:var(--muted);margin-top:5px}
+.kpi-sub{font-size:11px;color:var(--muted);margin-top:5px}
 .kpi-trend{position:absolute;right:16px;top:16px;font-size:10px;padding:2px 8px;border-radius:10px}
 .kpi-trend.up{background:rgba(26,122,74,.2);color:#4CAF87}
 .kpi-trend.down{background:rgba(192,57,43,.15);color:#E57368}
 
 /* CHARTS */
 .charts-row{display:grid;grid-template-columns:1.2fr 1fr;gap:14px;margin-bottom:1.5rem}
-.layout-3{display:grid;grid-template-columns:1fr 1fr 280px;gap:14px;margin-bottom:1.5rem}
-.layout-2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:1.5rem}
-.panel{background:var(--glass);border:1px solid var(--border);border-radius:10px;padding:20px}
+.layout-3{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(240px,280px);gap:14px;margin-bottom:1.5rem}
+.layout-2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-bottom:1.5rem}
+.panel{min-width:0;background:var(--glass);border:1px solid var(--border);border-radius:10px;padding:20px}
 .panel h3{font-size:11px;letter-spacing:.12em;color:var(--gold);text-transform:uppercase;margin-bottom:16px}
 .donut-wrap{display:flex;gap:20px;align-items:center}
 .donut-chart-area{position:relative;width:180px;height:180px;flex-shrink:0}
@@ -68,7 +68,7 @@ body{background:var(--navy);font-family:'Lato',sans-serif;color:var(--white);min
 .legend-row{display:flex;align-items:center;gap:8px;font-size:11px}
 .legend-dot{width:8px;height:8px;border-radius:2px;flex-shrink:0}
 .legend-name{color:var(--muted);flex:1}
-.legend-val{color:var(--white);font-weight:700}
+.legend-val{color:var(--white);font-weight:700;font-variant-numeric:tabular-nums}
 .legend-pct{color:var(--gold);font-size:10px}
 .ampm-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
 .ampm-card{background:rgba(255,255,255,.04);border:1px solid var(--border);border-radius:8px;padding:14px;text-align:center}
@@ -108,7 +108,7 @@ body{background:var(--navy);font-family:'Lato',sans-serif;color:var(--white);min
 .rank-name{color:var(--muted);flex:1}
 .rank-bar-wrap{width:80px;height:4px;background:rgba(255,255,255,.07);border-radius:2px}
 .rank-bar{height:4px;border-radius:2px;background:linear-gradient(90deg,var(--navy3),var(--gold))}
-.rank-val{color:var(--white);font-weight:700;min-width:50px;text-align:right}
+.rank-val{color:var(--white);font-weight:700;min-width:72px;text-align:right;font-variant-numeric:tabular-nums}
 
 /* TABLE */
 .table-controls{display:flex;gap:10px;margin-bottom:12px;flex-wrap:wrap}
@@ -147,8 +147,48 @@ tr:hover td{background:rgba(201,168,76,.04)}
 @keyframes countUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
 .kpi-val.animating{animation:countUp .5s ease forwards}
 
-.footer{text-align:center;padding:1.5rem;font-size:10px;color:rgba(255,255,255,.2);letter-spacing:.1em}
-.footer span{color:var(--gold);opacity:.5}
+.footer{text-align:center;padding:1.5rem;font-size:11px;color:var(--muted);letter-spacing:.1em}
+.footer span{color:var(--gold2)}
+
+/* RESPONSIVE */
+.header-titles{min-width:0}
+@media (max-width:1200px){
+  .layout-3{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .layout-3>.panel:last-child{grid-column:1/-1}
+}
+@media (max-width:1100px){
+  .header{height:auto;padding:12px 1.25rem;flex-wrap:wrap;gap:12px}
+  .header-titles{flex:1 1 260px}
+  .header-right{width:100%}
+  .main{padding:1.25rem}
+  .kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:800px){
+  .layout-3,.layout-2{grid-template-columns:minmax(0,1fr)}
+  .layout-3>.panel:last-child{grid-column:auto}
+}
+@media (max-width:560px){
+  .header{position:relative}
+  .header img{width:40px;height:40px}
+  .header-titles h1{font-size:13px}
+  .header-titles p{font-size:10px}
+  .badge-date{display:none}
+  .header-right{gap:8px}
+  .pdf-btn{flex:1;justify-content:center}
+  .ctrl-group{width:100%}
+  .ctrl-btn{flex:1;padding:10px 0;font-size:12px}
+  .main{padding:1rem .75rem}
+  .kpi-grid{gap:8px}
+  .kpi-card{padding:14px 12px}
+  .kpi-val{font-size:19px}
+  .kpi-label{font-size:9px}
+  .donut-wrap{flex-direction:column;align-items:stretch}
+  .donut-chart-area{margin:0 auto}
+  .table-controls .filter-sel{flex:1}
+  td:first-child,th:first-child{position:sticky;left:0;background:#0F2347;z-index:1}
+  .pagination{flex-wrap:wrap;justify-content:center}
+  .pg-btn{padding:8px 13px}
+}
 
 @media print{
   @page{size:A4 landscape;margin:10mm}
@@ -188,14 +228,12 @@ tr:hover td{background:rgba(201,168,76,.04)}
 <div class="section-label">Indicadores Clave de Rendimiento</div>
 <div class="kpi-grid">
   <div class="kpi-card accent" onmouseenter="showTooltip(event,this)" onmouseleave="hideTooltip()">
-    <div class="kpi-trend up">+52 lib.</div>
     <div class="kpi-icon">💰</div>
     <div class="kpi-label">Total General Recaudado</div>
     <div class="kpi-val gold" id="kv0">$37,818.00</div>
     <div class="kpi-sub">52 libretas consolidadas</div>
   </div>
   <div class="kpi-card" onmouseenter="showTooltip(event,this)" onmouseleave="hideTooltip()">
-    <div class="kpi-trend up">+38.7%</div>
     <div class="kpi-icon">🔵</div>
     <div class="kpi-label">Total Seguros Estudiantiles</div>
     <div class="kpi-val" id="kv1">$14,640.00</div>
@@ -285,8 +323,8 @@ tr:hover td{background:rgba(201,168,76,.04)}
       <h3>Alertas Automáticas</h3>
       <div class="alert-item warn"><div class="alert-dot"></div><div class="alert-text"><span class="alert-strong">241</span> contribuciones menores registradas</div></div>
       <div class="alert-item danger"><div class="alert-dot"></div><div class="alert-text"><span class="alert-strong">94</span> facturas anuladas en el período</div></div>
-      <div class="alert-item ok"><div class="alert-dot"></div><div class="alert-text">Libreta <span class="alert-strong">451-500</span> con recaudación máxima: <span class="alert-strong">$819.0</span></div></div>
-      <div class="alert-item danger"><div class="alert-dot"></div><div class="alert-text">Libreta <span class="alert-strong">2501-2550 anulados</span> — Revisar</div></div>
+      <div class="alert-item ok"><div class="alert-dot"></div><div class="alert-text">Libreta <span class="alert-strong">451-500</span> con recaudación máxima: <span class="alert-strong">$819.00</span></div></div>
+      <div class="alert-item danger"><div class="alert-dot"></div><div class="alert-text">Libreta <span class="alert-strong">2501-2550 anulados</span> — Revisar</div></div>
     </div>
   </div>
 </div>
@@ -365,6 +403,9 @@ const COLORS = ['#1A7EC9','#C9A84C','#2ECC71','#9B59B6','#E74C3C','#1ABC9C','#E6
 const RUBROS = ['Seguro','APF','Act. Cult.','Delegación','Olimpiadas','Apoyo Ec.','Enfermería'];
 const VALS   = [14640.0, 6396.5, 4459.0, 4476.0, 4462.0, 2254.0, 1135.5];
 
+// Formato de montos: siempre 2 decimales y separador de miles
+const money=n=>'$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+
 // Date
 document.getElementById('fechaHoy').textContent =
   new Date().toLocaleDateString('es-PA',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
@@ -373,13 +414,13 @@ document.getElementById('fechaHoy').textContent =
 const dl=document.getElementById('donutLegend');
 RUBROS.forEach((r,i)=>{
   const pct=((VALS[i]/TOTAL)*100).toFixed(1);
-  dl.innerHTML+=`<div class="legend-row"><div class="legend-dot" style="background:${COLORS[i]}"></div><span class="legend-name">${r}</span><span class="legend-val">$${VALS[i].toLocaleString()}</span><span class="legend-pct">${pct}%</span></div>`;
+  dl.innerHTML+=`<div class="legend-row"><div class="legend-dot" style="background:${COLORS[i]}"></div><span class="legend-name">${r}</span><span class="legend-val">${money(VALS[i])}</span><span class="legend-pct">${pct}%</span></div>`;
 });
 
 new Chart(document.getElementById('chartDonut'),{
   type:'doughnut',
   data:{labels:RUBROS,datasets:[{data:VALS,backgroundColor:COLORS,borderWidth:2,borderColor:'rgba(11,30,63,.8)',hoverOffset:6}]},
-  options:{responsive:true,maintainAspectRatio:false,cutout:'72%',plugins:{legend:{display:false},tooltip:{callbacks:{label:ctx=>' $'+ctx.parsed.toLocaleString()+' ('+((ctx.parsed/TOTAL)*100).toFixed(1)+'%)'}}}}
+  options:{responsive:true,maintainAspectRatio:false,cutout:'72%',plugins:{legend:{display:false},tooltip:{callbacks:{label:ctx=>' '+money(ctx.parsed)+' ('+((ctx.parsed/TOTAL)*100).toFixed(1)+'%)'}}}}
 });
 
 // AM/PM bar
@@ -407,7 +448,7 @@ const maxT=top8[0].t;
 const rl=document.getElementById('rankingList');
 top8.forEach((r,i)=>{
   const pct=Math.round((r.t/maxT)*100);
-  rl.innerHTML+=`<div class="rank-row"><span class="rank-num">${i+1}</span><span class="rank-name">${r.l}</span><div class="rank-bar-wrap"><div class="rank-bar" style="width:${pct}%"></div></div><span class="rank-val">$${r.t.toLocaleString()}</span></div>`;
+  rl.innerHTML+=`<div class="rank-row"><span class="rank-num">${i+1}</span><span class="rank-name">${r.l}</span><div class="rank-bar-wrap"><div class="rank-bar" style="width:${pct}%"></div></div><span class="rank-val">${money(r.t)}</span></div>`;
 });
 
 // TABLE
@@ -431,13 +472,13 @@ function getFiltered(){
   });
 }
 function pillAn(n){if(n===0)return '<span class="pill ok">0</span>';if(n<=5)return`<span class="pill warn">${n}</span>`;return`<span class="pill danger">${n}</span>`;}
-function pillCm(n){if(n===0)return'<span style="color:#555">—</span>';if(n<=10)return`<span class="pill warn">${n}</span>`;return`<span class="pill danger">${n}</span>`;}
+function pillCm(n){if(n===0)return'<span style="color:var(--muted);opacity:.6">—</span>';if(n<=10)return`<span class="pill warn">${n}</span>`;return`<span class="pill danger">${n}</span>`;}
 function renderTable(){currentPage=1;drawTable();}
 function drawTable(){
   const rows=getFiltered();
   const start=(currentPage-1)*PER_PAGE;
   const page=rows.slice(start,start+PER_PAGE);
-  document.getElementById('tableBody').innerHTML=page.map(r=>`<tr><td><strong>${r.l}</strong></td><td class="num">$${r.s}</td><td class="num">$${r.a}</td><td class="num">$${r.c}</td><td class="num">$${r.d}</td><td class="num">$${r.o}</td><td class="num">$${r.ap}</td><td class="num">$${r.e}</td><td class="num"><strong>$${r.t.toLocaleString()}</strong></td><td class="num">${pillAn(r.an)}</td><td class="num">${pillCm(r.cm)}</td></tr>`).join('');
+  document.getElementById('tableBody').innerHTML=page.map(r=>`<tr><td><strong>${r.l}</strong></td><td class="num">${money(r.s)}</td><td class="num">${money(r.a)}</td><td class="num">${money(r.c)}</td><td class="num">${money(r.d)}</td><td class="num">${money(r.o)}</td><td class="num">${money(r.ap)}</td><td class="num">${money(r.e)}</td><td class="num"><strong>${money(r.t)}</strong></td><td class="num">${pillAn(r.an)}</td><td class="num">${pillCm(r.cm)}</td></tr>`).join('');
   document.getElementById('pgInfo').textContent=`Mostrando ${start+1}-${Math.min(start+PER_PAGE,rows.length)} de ${rows.length} libretas`;
   const tp=Math.ceil(rows.length/PER_PAGE);
   document.getElementById('paginationDiv').innerHTML=Array.from({length:tp},(_,i)=>`<button class="pg-btn${i+1===currentPage?' active':''}" onclick="goPage(${i+1})">${i+1}</button>`).join('');
@@ -461,21 +502,21 @@ function exportarPDF(){
   style.textContent='@media print{.header .ctrl-group,.pdf-btn,.pagination,#paginationDiv,.table-controls,.kpi-tooltip,.pg-info{display:none!important}body{background:#0B1E3F!important}.header{position:relative!important}@page{size:A4 landscape;margin:12mm}}';
   document.head.appendChild(style);
   const tbody=document.getElementById('tableBody'),old=tbody.innerHTML;
-  tbody.innerHTML=getFiltered().map(r=>`<tr><td><strong>${r.l}</strong></td><td class="num">$${r.s}</td><td class="num">$${r.a}</td><td class="num">$${r.c}</td><td class="num">$${r.d}</td><td class="num">$${r.o}</td><td class="num">$${r.ap}</td><td class="num">$${r.e}</td><td class="num"><strong>$${r.t.toLocaleString()}</strong></td><td class="num">${pillAn(r.an)}</td><td class="num">${pillCm(r.cm)}</td></tr>`).join('');
+  tbody.innerHTML=getFiltered().map(r=>`<tr><td><strong>${r.l}</strong></td><td class="num">${money(r.s)}</td><td class="num">${money(r.a)}</td><td class="num">${money(r.c)}</td><td class="num">${money(r.d)}</td><td class="num">${money(r.o)}</td><td class="num">${money(r.ap)}</td><td class="num">${money(r.e)}</td><td class="num"><strong>${money(r.t)}</strong></td><td class="num">${pillAn(r.an)}</td><td class="num">${pillCm(r.cm)}</td></tr>`).join('');
   window.print();
   setTimeout(()=>{tbody.innerHTML=old;const ps=document.getElementById('ps');if(ps)ps.remove();},1000);
 }
 
 // KPI COUNTER ANIMATION
-function animateCounter(el,target,prefix,suffix,dur){
+function animateCounter(el,target,prefix,suffix,dur,isMoney){
   const start=performance.now();
   function step(now){
     const p=Math.min((now-start)/dur,1);
     const ease=1-Math.pow(1-p,3);
     const cur=target*ease;
-    el.textContent=prefix+(Number.isInteger(target)?Math.round(cur).toLocaleString():cur.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g,','))+suffix;
+    el.textContent=isMoney?money(cur):prefix+(Number.isInteger(target)?Math.round(cur).toLocaleString():cur.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g,','))+suffix;
     if(p<1)requestAnimationFrame(step);
-    else el.textContent=prefix+(Number.isInteger(target)?target.toLocaleString():target.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g,','))+suffix;
+    else el.textContent=isMoney?money(target):prefix+(Number.isInteger(target)?target.toLocaleString():target.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g,','))+suffix;
   }
   requestAnimationFrame(step);
 }
@@ -492,7 +533,7 @@ window.addEventListener('load',()=>{
   ];
   targets.forEach((t,i)=>{
     const el=document.getElementById(t.id);
-    if(el) setTimeout(()=>animateCounter(el,t.v,t.pre,t.suf,1000+i*80),200+i*100);
+    if(el) setTimeout(()=>animateCounter(el,t.v,t.pre,t.suf,1000+i*80,t.pre==='$'),200+i*100);
   });
 });
 </script>
