@@ -39,12 +39,12 @@ body{background:var(--navy);font-family:'Lato',sans-serif;color:var(--white);min
 
 /* KPI */
 .kpi-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:1.5rem}
-.kpi-card{background:var(--glass);border:1px solid var(--border);border-radius:10px;padding:18px 20px;position:relative;overflow:hidden;transition:border-color .2s;cursor:pointer}
+.kpi-card{background:var(--glass);border:1px solid var(--border);border-radius:10px;padding:18px 20px;position:relative;overflow:hidden;transition:border-color .2s}
 .kpi-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.5}
 .kpi-card.accent{border-color:var(--gold)}
 .kpi-card.accent::before{opacity:1}
 .kpi-card:hover{border-color:rgba(201,168,76,.4)}
-.kpi-icon{width:32px;height:32px;border-radius:8px;background:rgba(201,168,76,.12);display:flex;align-items:center;justify-content:center;margin-bottom:10px;font-size:15px}
+.kpi-icon{width:32px;height:32px;border-radius:8px;background:rgba(201,168,76,.12);display:flex;align-items:center;justify-content:center;margin-bottom:10px;color:var(--gold2)}
 .kpi-label{font-size:10px;letter-spacing:.1em;color:var(--muted);text-transform:uppercase;margin-bottom:4px}
 .kpi-val{font-size:26px;font-weight:700;color:var(--white);line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
 .kpi-val.gold{color:var(--gold2)}
@@ -78,6 +78,9 @@ body{background:var(--navy);font-family:'Lato',sans-serif;color:var(--white);min
 .ampm-val{font-size:22px;font-weight:700;color:var(--white)}
 .ampm-sub{font-size:10px;color:var(--muted);margin-top:2px}
 
+.est-tag{font-family:Lato,sans-serif;font-size:9px;letter-spacing:.08em;color:var(--navy);background:var(--gold2);padding:2px 7px;border-radius:4px;margin-left:6px;vertical-align:middle}
+.est-note{font-size:11px;color:var(--muted);margin:-8px 0 12px}
+
 /* SEMAFORO */
 .semaforo{display:flex;gap:18px;justify-content:center;margin:10px 0}
 .sem-item{text-align:center}
@@ -100,6 +103,10 @@ body{background:var(--navy);font-family:'Lato',sans-serif;color:var(--white);min
 .alert-item.ok .alert-dot{background:#2ECC71}
 .alert-text{color:var(--muted)}
 .alert-strong{color:var(--white);font-weight:700}
+
+.trend-note{font-size:11px;color:var(--muted);margin-top:12px;line-height:1.5}
+.trend-note strong{color:var(--white)}
+.trend-dot{display:inline-block;width:8px;height:8px;border-radius:2px;background:#E57368;margin-right:6px}
 
 /* RANKING */
 .rank-row{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--border);font-size:11px}
@@ -214,11 +221,6 @@ tr:hover td{background:rgba(201,168,76,.04)}
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="13" x2="15" y2="13"/><line x1="9" y1="17" x2="15" y2="17"/></svg>
       Exportar PDF
     </button>
-    <div class="ctrl-group">
-      <button class="ctrl-btn" onclick="filtrarTurno('TODOS')">Todos</button>
-      <button class="ctrl-btn" onclick="filtrarTurno('AM')">⬆ AM</button>
-      <button class="ctrl-btn" onclick="filtrarTurno('PM')">⬇ PM</button>
-    </div>
   </div>
 </div>
 
@@ -227,50 +229,50 @@ tr:hover td{background:rgba(201,168,76,.04)}
 <!-- KPIs -->
 <div class="section-label">Indicadores Clave de Rendimiento</div>
 <div class="kpi-grid">
-  <div class="kpi-card accent" onmouseenter="showTooltip(event,this)" onmouseleave="hideTooltip()">
-    <div class="kpi-icon">💰</div>
+  <div class="kpi-card accent">
+    <div class="kpi-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg></div>
     <div class="kpi-label">Total General Recaudado</div>
     <div class="kpi-val gold" id="kv0">$37,818.00</div>
     <div class="kpi-sub">52 libretas consolidadas</div>
   </div>
-  <div class="kpi-card" onmouseenter="showTooltip(event,this)" onmouseleave="hideTooltip()">
-    <div class="kpi-icon">🔵</div>
+  <div class="kpi-card">
+    <div class="kpi-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M12 9v6M9 12h6"/></svg></div>
     <div class="kpi-label">Total Seguros Estudiantiles</div>
     <div class="kpi-val" id="kv1">$14,640.00</div>
     <div class="kpi-sub">38.7% del total recaudado</div>
   </div>
-  <div class="kpi-card" onmouseenter="showTooltip(event,this)" onmouseleave="hideTooltip()">
-    <div class="kpi-icon">🏛</div>
+  <div class="kpi-card">
+    <div class="kpi-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 10h16M12 3l8 5H4z"/><path d="M6 10v8M10 10v8M14 10v8M18 10v8"/></svg></div>
     <div class="kpi-label">Total APF</div>
     <div class="kpi-val" id="kv2">$6,396.50</div>
     <div class="kpi-sub">16.9% del total recaudado</div>
   </div>
-  <div class="kpi-card" onmouseenter="showTooltip(event,this)" onmouseleave="hideTooltip()">
-    <div class="kpi-icon">🌅</div>
+  <div class="kpi-card">
+    <div class="kpi-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></div>
     <div class="kpi-label">Alumnos Turno AM</div>
     <div class="kpi-val" id="kv3">1,496</div>
     <div class="kpi-sub">58.3% de los alumnos</div>
   </div>
-  <div class="kpi-card" onmouseenter="showTooltip(event,this)" onmouseleave="hideTooltip()">
-    <div class="kpi-icon">🌆</div>
+  <div class="kpi-card">
+    <div class="kpi-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></div>
     <div class="kpi-label">Alumnos Turno PM</div>
     <div class="kpi-val" id="kv4">1,071</div>
     <div class="kpi-sub">41.7% de los alumnos</div>
   </div>
-  <div class="kpi-card" onmouseenter="showTooltip(event,this)" onmouseleave="hideTooltip()">
-    <div class="kpi-icon">📋</div>
+  <div class="kpi-card">
+    <div class="kpi-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/></svg></div>
     <div class="kpi-label">Contribuciones Menores</div>
     <div class="kpi-val" id="kv5">241</div>
     <div class="kpi-sub">Casos registrados en el período</div>
   </div>
-  <div class="kpi-card" onmouseenter="showTooltip(event,this)" onmouseleave="hideTooltip()">
-    <div class="kpi-icon">🛡️</div>
+  <div class="kpi-card">
+    <div class="kpi-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/></svg></div>
     <div class="kpi-label">Solo Seguro</div>
     <div class="kpi-val" id="kv6">119</div>
     <div class="kpi-sub">Incluye seguro y seguro + $1 APF</div>
   </div>
-  <div class="kpi-card" onmouseenter="showTooltip(event,this)" onmouseleave="hideTooltip()">
-    <div class="kpi-icon">👨‍👩‍👧</div>
+  <div class="kpi-card">
+    <div class="kpi-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c2.8.4 5 2.8 5 5.8"/></svg></div>
     <div class="kpi-label">Parientes</div>
     <div class="kpi-val" id="kv7">197</div>
     <div class="kpi-sub">Descuentos de parientes aplicados</div>
@@ -294,7 +296,8 @@ tr:hover td{background:rgba(201,168,76,.04)}
     </div>
   </div>
   <div class="panel">
-    <h3>Comparativo AM vs PM</h3>
+    <h3>Comparativo AM vs PM <span class="est-tag">Estimado</span></h3>
+    <p class="est-note">Reparto 52% / 48% aplicado a cada rubro. Falta cargar los montos reales por turno.</p>
     <div class="ampm-grid">
       <div class="ampm-card">
         <div class="ampm-badge am">TURNO AM</div>
@@ -312,7 +315,7 @@ tr:hover td{background:rgba(201,168,76,.04)}
   <div class="panel" style="display:flex;flex-direction:column;gap:14px">
     <div>
       <h3>Indicador de Eficiencia</h3>
-      <div class="semaforo">
+      <div class="semaforo" role="img" aria-label="Estado: Excelente">
         <div class="sem-item"><div class="sem-dot green"></div><div class="sem-label">Excelente</div></div>
         <div class="sem-item"><div class="sem-dot yellow inactive"></div><div class="sem-label">Atención</div></div>
         <div class="sem-item"><div class="sem-dot red inactive"></div><div class="sem-label">Crítico</div></div>
@@ -332,8 +335,9 @@ tr:hover td{background:rgba(201,168,76,.04)}
 <!-- TENDENCIA + RANKING -->
 <div class="layout-2">
   <div class="panel">
-    <h3>Tendencia de Recaudación por Libreta</h3>
+    <h3>Recaudación por Libreta</h3>
     <div style="position:relative;height:220px"><canvas id="chartTrend"></canvas></div>
+    <p class="trend-note" id="trendNote"></p>
   </div>
   <div class="panel">
     <h3>Ranking Operativo — Top 8 Libretas</h3>
@@ -388,18 +392,11 @@ tr:hover td{background:rgba(201,168,76,.04)}
 
 <div class="footer"><span>APF Instituto Fermín Naudeau</span> &nbsp;·&nbsp; Dashboard Ejecutivo 2026 &nbsp;·&nbsp; Consolidado Revisado — 36 alumnos adicionales</div>
 
-<!-- TOOLTIP -->
-<div class="kpi-tooltip" id="kpiTooltip">
-  <div class="kpi-tooltip-icon">🌟</div>
-  <div class="kpi-tooltip-msg">"Gracias por su apoyo y apreciamos que siga con nosotros en futuras actividades."</div>
-  <div class="kpi-tooltip-line"></div>
-  <div class="kpi-tooltip-sub">— APF Instituto Fermín Naudeau</div>
-</div>
 
 <script>
 const DATA = [{"l": "001-50", "t": 753.0, "s": 276.0, "a": 132.0, "c": 92.0, "d": 92.0, "o": 92.0, "ap": 46.0, "e": 23.0, "an": 4, "cm": 0}, {"l": "51-100", "t": 783.0, "s": 288.0, "a": 135.0, "c": 96.0, "d": 96.0, "o": 96.0, "ap": 48.0, "e": 24.0, "an": 2, "cm": 0}, {"l": "101-150", "t": 756.0, "s": 276.0, "a": 135.0, "c": 92.0, "d": 92.0, "o": 92.0, "ap": 46.0, "e": 23.0, "an": 4, "cm": 0}, {"l": "151-200", "t": 792.0, "s": 288.0, "a": 144.0, "c": 96.0, "d": 96.0, "o": 96.0, "ap": 48.0, "e": 24.0, "an": 2, "cm": 0}, {"l": "201-250", "t": 740.0, "s": 276.0, "a": 132.0, "c": 88.0, "d": 88.0, "o": 88.0, "ap": 45.0, "e": 23.0, "an": 4, "cm": 0}, {"l": "251-300", "t": 808.0, "s": 300.0, "a": 144.0, "c": 96.0, "d": 98.0, "o": 96.0, "ap": 49.0, "e": 25.0, "an": 0, "cm": 2}, {"l": "301-350", "t": 806.0, "s": 300.0, "a": 138.0, "c": 98.0, "d": 98.0, "o": 98.0, "ap": 49.0, "e": 25.0, "an": 0, "cm": 1}, {"l": "351-400", "t": 798.0, "s": 294.0, "a": 144.0, "c": 96.0, "d": 96.0, "o": 96.0, "ap": 48.0, "e": 24.0, "an": 1, "cm": 0}, {"l": "401-450", "t": 792.0, "s": 288.0, "a": 144.0, "c": 96.0, "d": 96.0, "o": 96.0, "ap": 48.0, "e": 24.0, "an": 2, "cm": 0}, {"l": "451-500", "t": 819.0, "s": 300.0, "a": 144.0, "c": 100.0, "d": 100.0, "o": 100.0, "ap": 50.0, "e": 25.0, "an": 0, "cm": 0}, {"l": "501-550", "t": 769.5, "s": 282.0, "a": 135.0, "c": 94.0, "d": 94.0, "o": 94.0, "ap": 47.0, "e": 23.5, "an": 3, "cm": 0}, {"l": "551-600", "t": 781.5, "s": 288.0, "a": 141.0, "c": 94.0, "d": 94.0, "o": 94.0, "ap": 47.0, "e": 23.5, "an": 2, "cm": 0}, {"l": "601-650", "t": 783.0, "s": 288.0, "a": 135.0, "c": 96.0, "d": 96.0, "o": 96.0, "ap": 48.0, "e": 24.0, "an": 2, "cm": 0}, {"l": "651-700", "t": 721.5, "s": 276.0, "a": 123.0, "c": 86.0, "d": 86.0, "o": 86.0, "ap": 43.0, "e": 21.5, "an": 4, "cm": 3}, {"l": "701-750", "t": 757.0, "s": 288.0, "a": 123.0, "c": 92.0, "d": 92.0, "o": 92.0, "ap": 46.0, "e": 24.0, "an": 2, "cm": 2}, {"l": "751-800", "t": 757.0, "s": 288.0, "a": 123.0, "c": 92.0, "d": 92.0, "o": 92.0, "ap": 46.0, "e": 24.0, "an": 2, "cm": 2}, {"l": "821-850", "t": 465.5, "s": 180.0, "a": 74.0, "c": 56.0, "d": 56.0, "o": 56.0, "ap": 29.0, "e": 14.5, "an": 0, "cm": 2}, {"l": "851-900", "t": 301.5, "s": 114.0, "a": 45.0, "c": 38.0, "d": 38.0, "o": 38.0, "ap": 19.0, "e": 9.5, "an": 0, "cm": 0}, {"l": "901-950", "t": 759.5, "s": 276.0, "a": 138.5, "c": 92.0, "d": 92.0, "o": 92.0, "ap": 46.0, "e": 23.0, "an": 4, "cm": 0}, {"l": "951-1000", "t": 724.5, "s": 300.0, "a": 108.0, "c": 82.0, "d": 82.0, "o": 82.0, "ap": 46.0, "e": 24.5, "an": 0, "cm": 9}, {"l": "1001-1050", "t": 803.0, "s": 300.0, "a": 135.0, "c": 98.0, "d": 98.0, "o": 98.0, "ap": 49.0, "e": 25.0, "an": 0, "cm": 1}, {"l": "1051-1100", "t": 732.5, "s": 276.0, "a": 123.0, "c": 90.0, "d": 88.0, "o": 88.0, "ap": 45.0, "e": 22.5, "an": 4, "cm": 3}, {"l": "1101-1150", "t": 725.0, "s": 294.0, "a": 120.0, "c": 82.0, "d": 82.0, "o": 82.0, "ap": 44.0, "e": 21.0, "an": 1, "cm": 8}, {"l": "1151-1200", "t": 722.5, "s": 300.0, "a": 120.0, "c": 80.0, "d": 80.0, "o": 80.0, "ap": 41.0, "e": 21.5, "an": 0, "cm": 10}, {"l": "1201-1250", "t": 753.5, "s": 294.0, "a": 136.0, "c": 86.0, "d": 86.0, "o": 86.0, "ap": 43.0, "e": 22.5, "an": 1, "cm": 6}, {"l": "1251-1300", "t": 754.0, "s": 282.0, "a": 126.0, "c": 92.0, "d": 92.0, "o": 92.0, "ap": 47.0, "e": 23.0, "an": 3, "cm": 1}, {"l": "1301-1350", "t": 747.5, "s": 300.0, "a": 120.0, "c": 86.0, "d": 90.0, "o": 86.0, "ap": 44.0, "e": 21.5, "an": 0, "cm": 7}, {"l": "1351-1400", "t": 766.5, "s": 288.0, "a": 126.0, "c": 94.0, "d": 94.0, "o": 94.0, "ap": 47.0, "e": 23.5, "an": 2, "cm": 1}, {"l": "1401-1450", "t": 671.5, "s": 264.0, "a": 116.0, "c": 76.0, "d": 76.0, "o": 78.0, "ap": 40.0, "e": 21.5, "an": 5, "cm": 8}, {"l": "1451-1500", "t": 790.0, "s": 294.0, "a": 135.0, "c": 96.0, "d": 96.0, "o": 96.0, "ap": 49.0, "e": 24.0, "an": 1, "cm": 1}, {"l": "1501-1550", "t": 746.0, "s": 288.0, "a": 128.0, "c": 88.0, "d": 88.0, "o": 88.0, "ap": 44.0, "e": 22.0, "an": 2, "cm": 4}, {"l": "1551-1660", "t": 713.0, "s": 282.0, "a": 123.0, "c": 82.0, "d": 82.0, "o": 82.0, "ap": 41.0, "e": 21.0, "an": 3, "cm": 6}, {"l": "1601-1650", "t": 727.5, "s": 294.0, "a": 124.0, "c": 82.0, "d": 82.0, "o": 82.0, "ap": 42.0, "e": 21.5, "an": 1, "cm": 8}, {"l": "1651-1700", "t": 728.5, "s": 300.0, "a": 126.0, "c": 80.0, "d": 80.0, "o": 80.0, "ap": 41.0, "e": 21.5, "an": 0, "cm": 10}, {"l": "1701-1750", "t": 748.5, "s": 288.0, "a": 114.0, "c": 92.0, "d": 92.0, "o": 92.0, "ap": 47.0, "e": 23.5, "an": 2, "cm": 2}, {"l": "1751-1800", "t": 705.5, "s": 276.0, "a": 118.0, "c": 84.0, "d": 84.0, "o": 84.0, "ap": 43.0, "e": 21.5, "an": 3, "cm": 6}, {"l": "1801-1850", "t": 768.0, "s": 294.0, "a": 129.0, "c": 92.0, "d": 92.0, "o": 92.0, "ap": 46.0, "e": 23.0, "an": 1, "cm": 3}, {"l": "1851-1900", "t": 793.0, "s": 294.0, "a": 138.0, "c": 96.0, "d": 96.0, "o": 96.0, "ap": 49.0, "e": 24.0, "an": 0, "cm": 3}, {"l": "1901-1950", "t": 731.5, "s": 288.0, "a": 118.0, "c": 86.0, "d": 86.0, "o": 86.0, "ap": 45.0, "e": 22.5, "an": 2, "cm": 5}, {"l": "1951-2000", "t": 739.0, "s": 294.0, "a": 130.0, "c": 84.0, "d": 84.0, "o": 84.0, "ap": 42.0, "e": 21.0, "an": 1, "cm": 7}, {"l": "2001-2050", "t": 724.5, "s": 276.0, "a": 113.0, "c": 90.0, "d": 90.0, "o": 90.0, "ap": 43.0, "e": 22.5, "an": 3, "cm": 3}, {"l": "2051-2100", "t": 737.5, "s": 288.0, "a": 127.0, "c": 86.0, "d": 86.0, "o": 86.0, "ap": 43.0, "e": 21.5, "an": 2, "cm": 5}, {"l": "2101-2150", "t": 727.5, "s": 294.0, "a": 123.0, "c": 82.0, "d": 82.0, "o": 84.0, "ap": 42.0, "e": 20.5, "an": 1, "cm": 8}, {"l": "2151-2200", "t": 719.5, "s": 300.0, "a": 120.0, "c": 80.0, "d": 80.0, "o": 80.0, "ap": 40.0, "e": 19.5, "an": 0, "cm": 11}, {"l": "2201-2250", "t": 675.5, "s": 270.0, "a": 109.0, "c": 79.0, "d": 79.0, "o": 79.0, "ap": 40.0, "e": 19.5, "an": 2, "cm": 11}, {"l": "2251-2300", "t": 599.5, "s": 258.0, "a": 96.0, "c": 67.0, "d": 65.0, "o": 65.0, "ap": 32.0, "e": 16.5, "an": 5, "cm": 14}, {"l": "2301-2350", "t": 650.5, "s": 288.0, "a": 107.0, "c": 68.0, "d": 66.0, "o": 68.0, "ap": 35.0, "e": 18.5, "an": 1, "cm": 17}, {"l": "2351-2400", "t": 707.5, "s": 288.0, "a": 107.0, "c": 86.0, "d": 82.0, "o": 84.0, "ap": 40.0, "e": 20.5, "an": 0, "cm": 10}, {"l": "2401-2450", "t": 587.5, "s": 276.0, "a": 98.0, "c": 57.0, "d": 56.0, "o": 58.0, "ap": 28.0, "e": 14.5, "an": 3, "cm": 20}, {"l": "2451-2500", "t": 711.5, "s": 276.0, "a": 112.0, "c": 80.0, "d": 100.0, "o": 80.0, "ap": 43.0, "e": 20.5, "an": 3, "cm": 7}, {"l": "2501-2550", "t": 650.0, "s": 276.0, "a": 104.0, "c": 70.0, "d": 72.0, "o": 74.0, "ap": 36.0, "e": 18.0, "an": 4, "cm": 11}, {"l": "2701-2750", "t": 793.0, "s": 294.0, "a": 138.0, "c": 96.0, "d": 96.0, "o": 96.0, "ap": 49.0, "e": 24.0, "an": 0, "cm": 3}];
 const TOTAL = 37818.0;
-const COLORS = ['#1A7EC9','#C9A84C','#2ECC71','#9B59B6','#E74C3C','#1ABC9C','#E67E22'];
+const COLORS = ['#3B82C4','#C9A84C','#8FB4E3','#E8CF85','#25578F','#8C7333','#C5CFDC'];
 const RUBROS = ['Seguro','APF','Act. Cult.','Delegación','Olimpiadas','Apoyo Ec.','Enfermería'];
 const VALS   = [14640.0, 6396.5, 4459.0, 4476.0, 4462.0, 2254.0, 1135.5];
 
@@ -435,12 +432,18 @@ new Chart(document.getElementById('chartAmPm'),{
   options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:true,labels:{color:'#B8C4D6',font:{size:10},boxWidth:10}}},scales:{x:{ticks:{color:'#B8C4D6',font:{size:9}},grid:{display:false}},y:{ticks:{color:'#B8C4D6',font:{size:9},callback:v=>'$'+v},grid:{color:'rgba(255,255,255,.05)'}}}}
 });
 
-// Trend
+// Recaudación por libreta (barras: las libretas son categorías, no meses)
+const medT=[...DATA.map(d=>d.t)].sort((a,b)=>a-b)[Math.floor(DATA.length/2)];
+const isLow=d=>d.t<medT*0.85;
 new Chart(document.getElementById('chartTrend'),{
-  type:'line',
-  data:{labels:DATA.map(d=>d.l),datasets:[{label:'Total',data:DATA.map(d=>d.t),borderColor:'#C9A84C',backgroundColor:'rgba(201,168,76,.08)',borderWidth:2,pointRadius:0,fill:true,tension:.35}]},
-  options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{x:{ticks:{color:'#B8C4D6',font:{size:8},maxTicksLimit:14,maxRotation:45},grid:{display:false}},y:{ticks:{color:'#B8C4D6',font:{size:9},callback:v=>'$'+v},grid:{color:'rgba(255,255,255,.04)'}}}}
+  type:'bar',
+  data:{labels:DATA.map(d=>d.l),datasets:[{label:'Total',data:DATA.map(d=>d.t),backgroundColor:DATA.map(d=>isLow(d)?'#E57368':'rgba(201,168,76,.75)'),borderRadius:2,barPercentage:.85,categoryPercentage:.9}]},
+  options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:ctx=>' '+money(ctx.parsed.y)+(isLow(DATA[ctx.dataIndex])?' · bajo lo normal':'')}}},scales:{x:{ticks:{color:'#B8C4D6',font:{size:8},maxTicksLimit:14,maxRotation:45},grid:{display:false}},y:{beginAtZero:true,ticks:{color:'#B8C4D6',font:{size:9},callback:v=>'$'+v},grid:{color:'rgba(255,255,255,.04)'}}}}
 });
+const lows=DATA.filter(isLow);
+document.getElementById('trendNote').innerHTML=lows.length
+  ? `<span class="trend-dot"></span>${lows.length} libreta${lows.length>1?'s':''} por debajo del 85% de la mediana (${money(medT)}): <strong>${lows.map(d=>d.l+' ('+money(d.t)+')').join(', ')}</strong>`
+  : `Todas las libretas están cerca de la mediana (${money(medT)}).`;
 
 // Ranking
 const top8=[...DATA].sort((a,b)=>b.t-a.t).slice(0,8);
@@ -486,15 +489,8 @@ function drawTable(){
 function goPage(p){currentPage=p;drawTable();}
 function setSortAndRender(k){if(sortKey===k)sortAsc=!sortAsc;else{sortKey=k;sortAsc=false;}document.getElementById('sortCol').value=k;drawTable();}
 function sortAndRender(){sortKey=document.getElementById('sortCol').value;sortAsc=false;drawTable();}
-function filtrarTurno(){drawTable();}
 drawTable();
 
-// TOOLTIP
-(function(){
-  const tip=document.getElementById('kpiTooltip');let ht;
-  window.showTooltip=function(e,el){clearTimeout(ht);const r=el.getBoundingClientRect(),vw=window.innerWidth;let l=r.left,t=r.bottom+10;if(l+250>vw)l=vw-260;if(t+140>window.innerHeight)t=r.top-140;tip.style.left=l+'px';tip.style.top=t+'px';tip.classList.add('visible');};
-  window.hideTooltip=function(){ht=setTimeout(()=>tip.classList.remove('visible'),120);};
-})();
 
 // PDF
 function exportarPDF(){
